@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="robots" content="noindex" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<title>Hershel Sigma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100..115,400..650&display=swap" rel="stylesheet" />
+<style>
+:root { --page:#F6F6F7; --surface:#FFFFFF; --line:#DCDCE0; --ink:#0E0E10; --muted:#64646C; --brand:#E4002B; --ok:#137A45; --bad:#C42118; color-scheme: light; }
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; }
+body { font-family: 'Mona Sans', ui-sans-serif, -apple-system, 'Segoe UI', sans-serif; -webkit-font-smoothing: antialiased; line-height: 1.5; background: var(--page); color: var(--ink); min-height: 100svh; display: flex; flex-direction: column; align-items: center; padding: 28px 18px 32px; }
+button, input { font: inherit; }
+.wrap { width: 100%; max-width: 440px; display: grid; gap: 22px; }
+.brand { justify-self: center; font-weight: 650; font-size: 18px; letter-spacing: .04em; text-decoration: none; color: var(--ink); }
+.brand .sig { color: var(--brand); }
+.card { background: var(--surface); border-radius: 20px; padding: 24px 20px 22px; box-shadow: 0 1px 2px rgba(14,14,16,.05), 0 18px 40px -20px rgba(14,14,16,.22); }
+form { display: grid; gap: 18px; }
+.field { display: grid; gap: 7px; }
+.field > span, legend { font-size: 14px; font-weight: 560; }
+input[type=text], input[type=tel] { width: 100%; height: 54px; padding: 0 16px; border-radius: 12px; border: 1.5px solid var(--line); background: #fff; color: var(--ink); font-size: 17px; outline: none; transition: border-color .15s; }
+input[type=text]:focus, input[type=tel]:focus { border-color: var(--ink); }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+legend { padding: 0; margin-bottom: 9px; }
+.pills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+.pill input { position: absolute; opacity: 0; pointer-events: none; }
+.pill span { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 12px; border: 1.5px solid var(--line); background: #fff; font-size: 16px; font-weight: 540; cursor: pointer; transition: border-color .15s, background .15s, color .15s; -webkit-tap-highlight-color: transparent; }
+.pill input:checked + span { border-color: var(--ink); background: var(--ink); color: #fff; }
+.pill input:focus-visible + span { outline: 2px solid var(--brand); outline-offset: 2px; }
+.submit { height: 58px; border: 0; border-radius: 14px; background: var(--ink); color: #fff; font-size: 17px; font-weight: 620; cursor: pointer; }
+.submit:disabled { opacity: .6; cursor: default; }
+.oops { font-size: 14px; color: var(--bad); margin: 0; }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.done { text-align: center; padding: 18px 8px 8px; }
+.done .tick { width: 56px; height: 56px; border-radius: 50%; margin: 0 auto 16px; display: grid; place-items: center; background: var(--ok); color: #fff; }
+.done h2 { margin: 0 0 8px; font-size: 24px; font-weight: 600; outline: none; }
+.done p { margin: 0; color: var(--muted); font-size: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="brand" href="/">H<span class="sig">&Sigma;</span>RSHEL</a>
+  <div class="card">
+    <form data-bio-lead>
+      <label class="field"><span>Full name</span><input type="text" name="name" autocomplete="name" required maxlength="80" /></label>
+      <label class="field"><span>Phone number</span><input type="tel" name="phone" inputmode="tel" autocomplete="tel-national" required placeholder="(555) 555-5555" /></label>
+      <fieldset>
+        <legend>How many agents do you have?</legend>
+        <div class="pills">
+          <label class="pill"><input type="radio" name="size" value="1-5" required /><span>1 to 5</span></label>
+          <label class="pill"><input type="radio" name="size" value="6-15" /><span>6 to 15</span></label>
+          <label class="pill"><input type="radio" name="size" value="16-30" /><span>16 to 30</span></label>
+          <label class="pill"><input type="radio" name="size" value="30+" /><span>30+</span></label>
+        </div>
+      </fieldset>
+      <div class="hp" aria-hidden="true"><label>Company website<input type="text" name="company_website" tabindex="-1" autocomplete="off" /></label></div>
+      <button class="submit" type="submit">Submit</button>
+      <p class="oops" data-oops hidden>That didn't go through. Try again, or text <a href="sms:+17869634340">(786) 963-4340</a>.</p>
+    </form>
+    <div class="done" data-done hidden>
+      <div class="tick"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h2 tabindex="-1">Got it.</h2>
+      <p>Nathan or Preston will reach out shortly.</p>
+    </div>
+  </div>
+</div>
+<script src="/assets/bio-lead.js" defer></script>
+</body>
+</html>
