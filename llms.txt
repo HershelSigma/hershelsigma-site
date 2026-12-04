@@ -1,6 +1,6 @@
 # Hershel Sigma AI
 
-> Hershel is a managed AI contact center and outbound sales platform for small and midsize sales teams, typically 3 to 25 seats, in solar, roofing, insurance and home services. One place to call new leads, work a list, take callbacks and set appointments, with AI running the dial pace and the phone numbers. Made by Hershel Sigma LLC.
+> Hershel is a managed AI contact center and outbound sales platform for sales teams of 5 to 50+ seats in home services, roofing, insurance and B2B or financial sales. One place to call new leads, work a list, take callbacks and set appointments, with AI running the dial pace and the phone numbers. Made by Hershel Sigma LLC.
 
 Hershel Sigma builds the rep console, the manager dashboard, the pacing AI and Compliance Shield in-house. Each client runs on its own dedicated cloud server, and Hershel Sigma manages it 24/7.
 
@@ -18,13 +18,13 @@ Hershel connects to GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM
 
 ## Who it is for
 
-B2B and B2C sales teams of 3 to 25 seats that win business on the phone and don't want to hire a dialer administrator. Hershel Sigma runs the server, the dial pace and the caller IDs.
+B2B and B2C sales teams of 5 to 50+ seats that win business on the phone and don't want to hire a dialer administrator. Hershel Sigma runs the server, the dial pace and the caller IDs.
 
-- Solar: setters book appointments, and the closer gets a brief before each one
 - Roofing and home services: new web leads get a call within seconds when a rep is free, and callbacks ring the team
 - Insurance: agents work lead lists and scheduled callbacks from one screen
+- B2B and financial sales: reps book appointments, and the closer gets a brief before each one
 
-Lending and business services teams fit too. Teams above 20 seats get Enterprise pricing.
+Teams above 20 seats get Enterprise pricing.
 
 ## Pricing
 
