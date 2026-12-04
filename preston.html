@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://hershelsigma.ai/assets/preston/photo.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600&family=Caveat:wght@700&family=Mona+Sans:wdth,wght@100..115,400..650&display=swap" rel="stylesheet" />
 <style>
 :root { --ink:#2D2D2D; --line:#E0E0E0; --bad:#C42118; color-scheme: light; }
 *, *::before, *::after { box-sizing: border-box; }
@@ -38,6 +38,16 @@ h1 svg { width: 18px; height: 18px; fill: #1D9BF0; margin-left: 4px; }
 .btn:hover { background: #444; }
 .btn:disabled { opacity: .6; cursor: default; }
 .site .btn { height: 54px; }
+.hershel { position: relative; }
+.hershel .btn { height: 60px; border-radius: 30px; }
+.hershel b { font-family: 'Mona Sans', ui-sans-serif, sans-serif; font-weight: 640; font-stretch: 112%; letter-spacing: .07em; font-size: 22px; line-height: 1; }
+.hershel b span { color: #FF2D4F; }
+.new svg { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.hershel { padding-top: 34px; }
+.new { position: absolute; right: 14px; top: -8px; display: flex; align-items: flex-start; gap: 4px; pointer-events: none; }
+.new svg { width: 26px; height: 34px; stroke-width: 2.4; margin-top: 8px; }
+.new { color: #E4002B; font: 700 24px/24px Caveat, cursive; }
+.hershel .btn { background: #0E0E10; }
 .connect { padding: 32px 18px 56px; }
 .connect h2 { font-size: 14px; line-height: 21px; font-weight: 600; text-align: center; margin-bottom: 16px; }
 .connect h3 { font-size: 14px; line-height: 21px; font-weight: 600; margin: 0 0 6px; }
@@ -78,7 +88,10 @@ form .btn { height: 44px; }
   </div>
   <section class="site">
     <p>For info about services visit my site or jot down your details below.</p>
-    <a class="btn" href="https://hershelsigma.ai/">Hershel Sigma</a>
+    <div class="hershel">
+      <span class="new">New dialer<svg viewBox="0 0 26 34" aria-hidden="true"><path d="M2 5C14 3 20 12 15 29M8.500 23L14.500 30L22 25"/></svg></span>
+      <a class="btn" href="https://hershelsigma.ai/" aria-label="Hershel Sigma, new dialer"><b aria-hidden="true">H<span>&Sigma;</span>RSHEL</b></a>
+    </div>
   </section>
   <section class="connect">
     <h2>Leave your contact details</h2>
