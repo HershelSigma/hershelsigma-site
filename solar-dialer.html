@@ -32,7 +32,7 @@
       "description": "What a solar appointment-setting floor needs from its dialer, how an AI dialer handles pace, caller IDs, closer handoffs and double-booking, and what to look for when choosing one.",
       "url": "https://hershelsigma.ai/solar-dialer",
       "datePublished": "2026-09-29",
-      "dateModified": "2026-09-29",
+      "dateModified": "2026-12-04",
       "author": { "@id": "https://hershelsigma.ai/#nathan-yonash" },
       "publisher": { "@id": "https://hershelsigma.ai/#org" },
       "about": ["Solar dialer", "AI dialer", "Solar appointment setting", "Predictive dialer"],
@@ -86,12 +86,12 @@
         {
           "@type": "Question",
           "name": "Does a solar dialer work with my CRM?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Hershel does. Closer briefs land on the contact in your CRM, every booking gets one, and booked leads stop getting dialed." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Hershel does. Closer briefs land on the contact in your CRM, every booking gets one, and booked leads stop getting dialed. Hershel connects to GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM through a REST API and webhooks." }
         },
         {
           "@type": "Question",
           "name": "How is a solar dialer priced?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Seat-based dialers charge per setter per month. Hershel is per seat too, and fully managed, with a 3 seat minimum. Your per seat price depends on your floor size; book a demo to get it. Founding sale: setup waived and half price for your first 3 months." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Seat-based dialers charge per setter per month. Hershel is fully managed. Pricing is per seat, with a 3 seat minimum: one rate for 1 to 10 seats, a lower rate on each seat from 11 to 20, and Enterprise pricing above 20. Founding sale through December 31: first week of dialing free, setup waived and half price for your first 3 months." }
         }
       ]
     }
@@ -117,11 +117,11 @@
   <div class="crumbs"><a href="/">Hershel Sigma AI</a> / Solar dialer</div>
   <div class="eyebrow">Guide</div>
   <h1>AI dialer for solar appointment setting</h1>
-  <p class="byline">By <strong>Nathan Yonash</strong>, Founder, Hershel Sigma AI &middot; Updated <time datetime="2026-09-29">September 29, 2026</time></p>
+  <p class="byline">By <strong>Nathan Yonash</strong>, Founder, Hershel Sigma AI &middot; Updated <time datetime="2026-12-04">December 4, 2026</time></p>
 
   <p class="answer">An <strong>AI dialer for solar</strong> is a predictive dialer whose pace, caller IDs and call notes are run by AI, built for homeowner lists with low answer rates and long qualifying calls. It keeps setters talking, rotates out flagged numbers, briefs the closer on every booking and keeps booked homeowners out of the dial pool.</p>
 
-  <p><a href="/">Hershel</a> was built and battle-tested on outbound solar appointment-setting floors in Texas and Florida run by its founder, Nathan Yonash, and this guide is written from that floor. It is about AI that runs the dialer around human setters, not bots that talk to homeowners. For the general definition, see <a href="/ai-dialer">what an AI dialer is</a>.</p>
+  <p><a href="/">Hershel</a> was built on outbound solar appointment-setting floors in Texas and Florida run by its founder, Nathan Yonash, and this guide is written from that floor. It is about AI that runs the dialer around human setters, not bots that talk to homeowners. For the general definition, see <a href="/ai-dialer">what an AI dialer is</a>.</p>
 
   <h2>Why solar appointment setting is hard on a dialer</h2>
   <p>Solar setting mixes cold homeowner lists with long qualifying conversations, and that mix breaks dialer settings built for short calls.</p>
@@ -146,7 +146,7 @@
 
   <h3>Pace that keeps setters talking</h3>
   <p>Pace on a solar floor is a moving target. Long bill-and-roof calls tie setters up unpredictably, then several free up at once. A pace set at the start of the shift ends up too slow when answers are thin and too fast when every setter is mid-call, which drops live homeowners.</p>
-  <p>An AI dialer reads drop rate and agent wait time and moves the dial level as they change. Hershel's Dialler Manager does this all shift, pushing for as many conversations as possible while it keeps the drop rate (drops divided by answered calls) under the ceiling the floor sets.</p>
+  <p>An AI dialer reads drop rate and agent wait time and moves the dial level as they change. Hershel's Agentic Manager does this all shift, pushing for as many conversations as possible while it keeps the drop rate (drops divided by answered calls) under the ceiling the floor sets.</p>
 
   <h3>Caller IDs that keep getting answered</h3>
   <p>Answer rate lives or dies on the caller ID. Hiya's 2026 State of the Call report found that <a href="https://www.hiya.com/state-of-the-call" rel="noopener">86% of calls from unknown numbers go unanswered</a>, and a number with a spam label does worse. One burned number can quietly drag down a campaign while everyone blames the list.</p>
@@ -175,7 +175,7 @@
 
   <div class="callout">
     <h3>How Hershel does it</h3>
-    <p>Hershel is an AI dialer built on a proven open-source dialing engine, then rebuilt around AI: its own rep console, its own manager screens, and AI that runs dial pace, caller IDs and call notes.</p>
+    <p>Hershel is an AI contact center and outbound sales platform. Hershel Sigma builds the rep console, the manager dashboard, the pacing AI and Compliance Shield in-house, and each client runs on its own dedicated cloud server.</p>
     <p>Setters work in Hershel's own web rep console, managers run the floor, campaigns and lists from its manager screens in the Hershel Sigma dashboard, and each client gets its own dedicated dialer server. It runs as a fully managed service, 24/7, so the floor can stay focused on setting appointments.</p>
   </div>
 
@@ -188,7 +188,7 @@
     <li><strong>How do notes reach the closer?</strong> The strongest answer is a brief built from the recording, in the CRM your closers already use, before the appointment.</li>
     <li><strong>What stops a booked homeowner from being called again?</strong> Booking and dialing should be linked, not left to setters.</li>
     <li><strong>Who runs it?</strong> Ask if the server is dedicated or shared, and who watches it around the clock.</li>
-    <li><strong>How does pricing scale?</strong> Per-seat pricing grows with every setter. A flat rate tied to floor size is easier to plan around.</li>
+    <li><strong>How does pricing scale?</strong> Ask what each added setter costs, whether the rate drops as the floor grows, and what is billed on top of the seat.</li>
     <li><strong>When does it alert a human?</strong> Only when someone has to act. Noisy alerts get muted.</li>
   </ol>
 
@@ -212,11 +212,11 @@
     </details>
     <details>
       <summary>Does a solar dialer work with my CRM?</summary>
-      <p>Hershel does. Closer briefs land on the contact in your CRM, every booking gets one, and booked leads stop getting dialed.</p>
+      <p>Hershel does. Closer briefs land on the contact in your CRM, every booking gets one, and booked leads stop getting dialed. Hershel connects to GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM through a REST API and webhooks.</p>
     </details>
     <details>
       <summary>How is a solar dialer priced?</summary>
-      <p>Seat-based dialers charge per setter per month. Hershel is per seat too, and fully managed, with a 3 seat minimum. Your per seat price depends on your floor size; book a demo to get it. Founding sale: setup waived and half price for your first 3 months.</p>
+      <p>Seat-based dialers charge per setter per month. Hershel is fully managed. Pricing is per seat, with a 3 seat minimum: one rate for 1 to 10 seats, a lower rate on each seat from 11 to 20, and Enterprise pricing above 20. Founding sale through December 31: first week of dialing free, setup waived and half price for your first 3 months.</p>
     </details>
   </div>
 
@@ -238,8 +238,8 @@
 
 <footer>
   <div class="wrap foot">
-    <div><a href="/">Home</a><a href="/ai-dialer">AI dialer</a><a href="/predictive-dialer">Predictive dialer</a><a href="/managed-dialer">Managed dialer</a><a href="/solar-dialer">AI dialer for solar</a><a href="/power-dialer-vs-predictive-dialer">Power dialer vs predictive dialer</a><a href="/spam-likely">Spam Likely calls</a><a href="/dial-level-calculator">Dial level calculator</a><a href="/about">About</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/security">Security</a><a href="https://status.hershelsigma.ai">Status</a><a href="/support">Support</a></div>
-    <div>&copy; 2026 Hershel Sigma LLC &middot; info@hershelsigma.ai &middot; <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate Sigma Voice LLC provides Hershel's phone lines.<span class="theme" role="group" aria-label="Color theme"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg>Light</button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Dark</button></span></div>
+    <div><a href="/">Home</a><a href="/ai-dialer">AI dialer</a><a href="/predictive-dialer">Predictive dialer</a><a href="/managed-dialer">Managed dialer</a><a href="/solar-dialer">AI dialer for solar</a><a href="/power-dialer-vs-predictive-dialer">Power dialer vs predictive dialer</a><a href="/spam-likely">Spam Likely calls</a><a href="/dial-level-calculator">Dial level calculator</a><a href="/vicidial-alternative">Hershel Sigma vs ViciDial</a><a href="/about">About</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/security">Security</a><a href="https://status.hershelsigma.ai">Status</a><a href="/support">Support</a></div>
+    <div>&copy; 2026 Hershel Sigma LLC &middot; info@hershelsigma.ai &middot; <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate <a href="/sigma-voice">Sigma Voice LLC</a> provides Hershel's phone lines.<span class="theme" role="group" aria-label="Color theme"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg>Light</button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Dark</button></span></div>
   </div>
 </footer>
 <script src="/assets/theme.js" defer></script>

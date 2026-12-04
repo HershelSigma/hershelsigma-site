@@ -116,7 +116,8 @@ td:first-child{font-weight:560;color:var(--ink)}
 
 footer{padding:40px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:16px 32px;flex-wrap:wrap}
-.foot a{color:var(--muted);text-decoration:none;margin-right:18px}
+.foot a{display:inline-block;color:var(--muted);text-decoration:none;margin-right:18px}
+.foot a[href="/sigma-voice"]{margin-right:0}
 .foot a:hover{color:var(--ink)}
 .theme{display:inline-flex;gap:2px;padding:2px;margin-left:16px;vertical-align:middle;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
 .theme button{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border:0;background:none;border-radius:6px;font:inherit;font-size:12px;font-weight:520;color:var(--muted);cursor:pointer;transition:background 140ms var(--ease),color 140ms var(--ease)}

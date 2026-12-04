@@ -32,7 +32,7 @@
       "description": "A managed dialer is an outbound dialer the vendor runs for you: server, carriers, caller IDs, dial pace, number health, updates and monitoring, so the floor only brings agents and leads.",
       "url": "https://hershelsigma.ai/managed-dialer",
       "datePublished": "2026-09-29",
-      "dateModified": "2026-09-29",
+      "dateModified": "2026-12-04",
       "author": { "@id": "https://hershelsigma.ai/#nathan-yonash" },
       "publisher": { "@id": "https://hershelsigma.ai/#org" },
       "about": ["Managed dialer", "Dialer management service", "Predictive dialer", "Outbound call center"],
@@ -76,7 +76,7 @@
         {
           "@type": "Question",
           "name": "Is a managed dialer more expensive than seat-based software?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It depends on floor size and what your team's time is worth. Seat-based software charges per agent per month and leaves the tuning and number work with you. A managed dialer usually charges a setup fee plus a flat monthly rate, so compare the full cost, including manager hours spent running the dialer and talk time lost when it runs badly." }
+          "acceptedAnswer": { "@type": "Answer", "text": "It depends on floor size and what your team's time is worth. Seat-based software charges per agent per month and leaves the tuning and number work with you. A managed dialer puts that work in the price, so compare the full cost, including manager hours spent running the dialer and talk time lost when it runs badly. Hershel is fully managed. Pricing is per seat, with a 3 seat minimum: one rate for 1 to 10 seats, a lower rate on each seat from 11 to 20, and Enterprise pricing above 20. Founding sale through December 31: first week of dialing free, setup waived and half price for your first 3 months." }
         },
         {
           "@type": "Question",
@@ -117,7 +117,7 @@
   <div class="crumbs"><a href="/">Hershel Sigma AI</a> / Managed dialer</div>
   <div class="eyebrow">Guide</div>
   <h1>What is a managed dialer?</h1>
-  <p class="byline">By <strong>Nathan Yonash</strong>, Founder, Hershel Sigma AI &middot; Updated <time datetime="2026-09-29">September 29, 2026</time></p>
+  <p class="byline">By <strong>Nathan Yonash</strong>, Founder, Hershel Sigma AI &middot; Updated <time datetime="2026-12-04">December 4, 2026</time></p>
 
   <p class="answer">A <strong>managed dialer</strong> is an outbound dialer that the vendor runs for you. The provider hosts the server, connects the carriers, manages caller IDs, tunes the dial pace, watches number health and handles updates and monitoring. Your floor brings the agents and the leads, and the vendor keeps the dialer calling.</p>
 
@@ -146,7 +146,7 @@
         <tr><td>Who manages caller IDs</td><td>You: buying, rotating and retiring numbers</td><td>Mostly you, sometimes with paid add-on tools</td><td>The vendor and its AI, which rotate out flagged numbers</td></tr>
         <tr><td>Who watches carriers</td><td>You</td><td>The vendor watches its platform; campaign-level problems usually reach you first</td><td>The vendor, including refusals that call records hide</td></tr>
         <tr><td>Who fixes it at 9am when calls stop</td><td>Your admin, if they are in and know where to look</td><td>You, working a support ticket with the vendor</td><td>The vendor, whose monitoring should catch it first</td></tr>
-        <tr><td>Pricing model</td><td>Little or no software cost; you pay for servers, carriers and admin time</td><td>Per agent per month, plus calling minutes and add-ons</td><td>Setup fee plus a flat monthly rate scoped to floor size and call volume</td></tr>
+        <tr><td>Pricing model</td><td>Little or no software cost; you pay for servers, carriers and admin time</td><td>Per agent per month, plus calling minutes and add-ons</td><td>Per seat or a flat monthly rate, with the operating work included. Hershel is per seat</td></tr>
         <tr><td>Best for</td><td>Teams with a strong in-house dialer admin</td><td>Small teams that want to start fast</td><td>Floors where talk time is the product</td></tr>
       </tbody>
     </table>
@@ -163,18 +163,18 @@
     <li><strong>Carrier monitoring.</strong> Carriers refuse calls at their own channel and calls-per-second limits, and those refusals can look like ordinary failed calls in standard reports. The provider should catch them.</li>
     <li><strong>Call notes to your CRM.</strong> Booked appointments should reach your CRM with notes on what the prospect said, so closers walk in prepared and setters keep dialing.</li>
     <li><strong>Alerts only when a human must act.</strong> A text for every small change trains managers to ignore alerts. Routine fixes should happen quietly.</li>
-    <li><strong>Clear pricing.</strong> You should know the setup fee, the monthly rate and what would change it before you buy.</li>
+    <li><strong>Clear pricing.</strong> You should know the price per seat, any setup fee and what is billed on top before you buy.</li>
   </ul>
 
   <div class="callout">
     <h3>How Hershel runs a floor</h3>
-    <p>Hershel is an AI dialer built on a proven open-source dialing engine, then rebuilt around AI: its own rep console, its own manager screens, and AI that runs dial pace, caller IDs and call notes.</p>
+    <p>Hershel is an AI contact center and outbound sales platform. Hershel Sigma builds the rep console, the manager dashboard, the pacing AI and Compliance Shield in-house, and each client runs on its own dedicated cloud server.</p>
     <ul>
-      <li><strong>Dialler Manager</strong> reads live campaign stats and adjusts the dial level so agents talk to as many people as possible while the drop rate stays under the ceiling the floor sets.</li>
-      <li><strong>The Shield</strong> watches every outbound caller ID for spam flags and carrier refusals, pulls flagged numbers out of rotation, replaces them, and pages a manager only when a human has to act. It works with the floor's own carrier account.</li>
+      <li><strong>Agentic Manager</strong> reads live campaign stats and adjusts the dial level so agents talk to as many people as possible while the drop rate stays under the ceiling the floor sets.</li>
+      <li><strong>Compliance Shield</strong> watches every outbound caller ID for spam flags and carrier refusals, pulls flagged numbers out of rotation, replaces them, and pages a manager only when a human has to act. It works with the floor's own carrier account.</li>
       <li><strong>Closable</strong> transcribes every appointment-set call and posts a closer brief on the contact in your CRM before the appointment, and booked leads stop getting dialed, so no prospect gets a second call.</li>
     </ul>
-    <p>Each client gets its own dedicated dialer server, and <a href="/">Hershel</a> runs it as a fully managed service, 24/7. Reps work in Hershel's web rep console, and managers run the floor, campaigns and lists from the Hershel Sigma dashboard. Hershel was built and battle-tested on solar appointment-setting floors in Texas and Florida.</p>
+    <p>Each client gets its own dedicated dialer server, and <a href="/">Hershel</a> runs it as a fully managed service, 24/7. Reps work in Hershel's web rep console, and managers run the floor, campaigns and lists from the Hershel Sigma dashboard. Hershel was built on solar appointment-setting floors in Texas and Florida.</p>
   </div>
 
   <h2>Questions to ask a managed dialer provider</h2>
@@ -186,7 +186,7 @@
     <li><strong>How do you catch carrier refusals that do not show up in call records?</strong> A provider that only reads dialer reports can miss a carrier quietly throwing calls away.</li>
     <li><strong>What will my managers be alerted about, and what do you handle without asking?</strong> You want few alerts, each one tied to a decision.</li>
     <li><strong>Do I keep control of my campaigns, lists and data?</strong> The floor should decide what gets dialed and when, and be able to export its lists.</li>
-    <li><strong>What is in the setup fee, what is in the monthly rate, and what changes the rate?</strong> Floor size and call volume are fair drivers. Surprise add-ons are not.</li>
+    <li><strong>What does a seat include, what is billed on top, and when does the rate change?</strong> The number of seats and the minutes you use are fair drivers. Surprise add-ons are not.</li>
   </ol>
 
   <h2>Frequently asked questions</h2>
@@ -201,7 +201,7 @@
     </details>
     <details>
       <summary>Is a managed dialer more expensive than seat-based software?</summary>
-      <p>It depends on floor size and what your team's time is worth. Seat-based software charges per agent per month and leaves the tuning and number work with you. A managed dialer usually charges a setup fee plus a flat monthly rate, so compare the full cost, including manager hours spent running the dialer and talk time lost when it runs badly.</p>
+      <p>It depends on floor size and what your team's time is worth. Seat-based software charges per agent per month and leaves the tuning and number work with you. A managed dialer puts that work in the price, so compare the full cost, including manager hours spent running the dialer and talk time lost when it runs badly. Hershel is fully managed. Pricing is per seat, with a 3 seat minimum: one rate for 1 to 10 seats, a lower rate on each seat from 11 to 20, and Enterprise pricing above 20. Founding sale through December 31: first week of dialing free, setup waived and half price for your first 3 months.</p>
     </details>
     <details>
       <summary>Do I keep control of my campaigns and lists?</summary>
@@ -219,7 +219,7 @@
 
   <div class="cta-box">
     <h2>See Hershel run a floor</h2>
-    <p>A managed AI dialer: server, pace, numbers and notes handled 24/7.</p>
+    <p>One platform for calls, callbacks and appointments, managed for you 24/7.</p>
     <a href="/#contact" class="btn btn-primary">Book a demo &rarr;</a>
   </div>
 
@@ -235,8 +235,8 @@
 
 <footer>
   <div class="wrap foot">
-    <div><a href="/">Home</a><a href="/ai-dialer">AI dialer</a><a href="/predictive-dialer">Predictive dialer</a><a href="/managed-dialer">Managed dialer</a><a href="/solar-dialer">AI dialer for solar</a><a href="/power-dialer-vs-predictive-dialer">Power dialer vs predictive dialer</a><a href="/spam-likely">Spam Likely calls</a><a href="/dial-level-calculator">Dial level calculator</a><a href="/about">About</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/security">Security</a><a href="https://status.hershelsigma.ai">Status</a><a href="/support">Support</a></div>
-    <div>&copy; 2026 Hershel Sigma LLC &middot; info@hershelsigma.ai &middot; <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate Sigma Voice LLC provides Hershel's phone lines.<span class="theme" role="group" aria-label="Color theme"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg>Light</button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Dark</button></span></div>
+    <div><a href="/">Home</a><a href="/ai-dialer">AI dialer</a><a href="/predictive-dialer">Predictive dialer</a><a href="/managed-dialer">Managed dialer</a><a href="/solar-dialer">AI dialer for solar</a><a href="/power-dialer-vs-predictive-dialer">Power dialer vs predictive dialer</a><a href="/spam-likely">Spam Likely calls</a><a href="/dial-level-calculator">Dial level calculator</a><a href="/vicidial-alternative">Hershel Sigma vs ViciDial</a><a href="/about">About</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/security">Security</a><a href="https://status.hershelsigma.ai">Status</a><a href="/support">Support</a></div>
+    <div>&copy; 2026 Hershel Sigma LLC &middot; info@hershelsigma.ai &middot; <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate <a href="/sigma-voice">Sigma Voice LLC</a> provides Hershel's phone lines.<span class="theme" role="group" aria-label="Color theme"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg>Light</button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Dark</button></span></div>
   </div>
 </footer>
 <script src="/assets/theme.js" defer></script>

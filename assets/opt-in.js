@@ -1,5 +1,5 @@
-// the Book a demo form in #contact: asks for an email first, then a name and phone, and posts
-// them to the api, which emails the team; the thank-you offers a time when the calendar has one
+// the Book a demo form in #contact: asks for an email first, then a name, phone and text consent,
+// and posts them to the api, which emails the team; the thank-you offers a time when the calendar has one
 (() => {
   const form = document.querySelector('[data-optin]');
   if (!form) return;
@@ -47,6 +47,7 @@
       company_website: v('company_website'),
     };
     if (v('phone')) body.phone = v('phone');
+    body.smsConsent = form.elements.smsConsent.checked;
 
     button.disabled = true;
     button.textContent = 'Sending...';
