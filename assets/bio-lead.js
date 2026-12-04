@@ -1,5 +1,5 @@
-// the bio-link form: name, email, phone and message, posted to the api, which files the contact in
-// the Hershel Sigma HighLevel and emails the team
+// the bio-link forms (preston.html: email and message, start.html: floor size), posted to the api,
+// which files the contact in the Hershel Sigma HighLevel and emails the team
 (() => {
   const form = document.querySelector('[data-bio-lead]');
   if (!form) return;
@@ -33,8 +33,10 @@
     const body = {
       name: form.elements.name.value.trim(),
       phone: digits,
-      email: form.elements.email.value.trim(),
-      message: form.elements.message.value.trim(),
+      // a field the page does not have stays undefined, so it is left out of the JSON
+      email: form.elements.email?.value.trim(),
+      message: form.elements.message?.value.trim(),
+      size: form.querySelector('input[name="size"]:checked')?.value,
       page: location.pathname + location.search,
       company_website: form.elements.company_website.value.trim(),
     };
