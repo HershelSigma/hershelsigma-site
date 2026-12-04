@@ -1,4 +1,4 @@
-// the bio-link form: name, phone and floor size, posted to the api, which files the contact in
+// the bio-link form: name, email, phone and message, posted to the api, which files the contact in
 // the Hershel Sigma HighLevel and emails the team
 (() => {
   const form = document.querySelector('[data-bio-lead]');
@@ -30,11 +30,11 @@
       phone.addEventListener('input', () => phone.setCustomValidity(''), { once: true });
       return;
     }
-    const size = form.querySelector('input[name="size"]:checked');
     const body = {
       name: form.elements.name.value.trim(),
       phone: digits,
-      size: size ? size.value : '',
+      email: form.elements.email.value.trim(),
+      message: form.elements.message.value.trim(),
       page: location.pathname + location.search,
       company_website: form.elements.company_website.value.trim(),
     };
