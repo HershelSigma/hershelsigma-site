@@ -22,7 +22,7 @@ B2B and B2C sales teams that win business on the phone: new lead follow-up, outb
 
 ## Pricing
 
-Fully managed. Pricing is per seat, with a 3 seat minimum: one rate for 1 to 10 seats, a lower rate on each seat from 11 to 20, and Enterprise pricing above 20. A seat is one rep login. Paying yearly costs less. Calling minutes are billed through your own carrier or the affiliate Sigma Voice LLC. Founding sale through December 31: first week of dialing free, setup waived and half price for your first 3 months. Get an exact price on a demo at https://hershelsigma.ai/#contact, or email info@hershelsigma.ai for Enterprise.
+Fully managed. Pricing is per seat, with a 3 seat minimum: one rate for 1 to 10 seats, a lower rate on each seat from 11 to 20, and Enterprise pricing above 20. A seat is one rep login. Paying yearly costs less. Calling minutes are billed through your own carrier or the affiliate Sigma Voice. Founding sale through December 31: first week of dialing free, setup waived and half price for your first 3 months. Get an exact price on a demo at https://hershelsigma.ai/#contact, or email info@hershelsigma.ai for Enterprise.
 
 ## Guides
 
@@ -39,7 +39,7 @@ Fully managed. Pricing is per seat, with a 3 seat minimum: one rate for 1 to 10 
 
 - [Home](https://hershelsigma.ai/): what Hershel Sigma AI does and how it works
 - [About](https://hershelsigma.ai/about): the company behind Hershel (Hershel Sigma LLC, founder Nathan Yonash), and how the name is spelled: Hershel, with no c (often mistyped as Herschel Sigma)
-- [Sigma Voice LLC](https://hershelsigma.ai/sigma-voice): the affiliated voice service provider behind Hershel phone lines, with its FCC registrations, customer verification and compliance contact
+- [Sigma Voice](https://hershelsigma.ai/sigma-voice): the affiliated voice service provider behind Hershel phone lines, with its FCC registrations, customer verification and compliance contact
 - [Terms and Conditions](https://hershelsigma.ai/terms-and-conditions)
 - [Privacy Policy](https://hershelsigma.ai/privacy)
 - [Security](https://hershelsigma.ai/security): how client data is protected in Hershel: a dedicated dialer server per client, encrypted keys and backups, the audit log, two-step login for admin accounts, and the providers that run it
