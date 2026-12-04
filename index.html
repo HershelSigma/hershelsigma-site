@@ -5,19 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<title>Hershel Sigma AI | AI Dialer for High-Volume Outbound Sales Teams</title>
-<meta name="description" content="Hershel Sigma AI fully manages your outbound dialer. Auto-tuned dial pace, caller IDs guarded 24/7, and a closer brief for every appointment, so your team just sells and reaches far more of its list." />
+<title>Hershel Sigma AI | AI Contact Center &amp; Outbound Sales Platform</title>
+<meta name="description" content="One platform for outbound calls, callbacks, new lead follow-up and appointment setting. AI runs the pace and protects your numbers. Fully managed." />
 <link rel="canonical" href="https://hershelsigma.ai/" />
 <meta name="robots" content="index, follow" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://hershelsigma.ai/" />
 <meta property="og:site_name" content="Hershel Sigma AI" />
-<meta property="og:title" content="Hershel Sigma AI | AI Dialer for High-Volume Outbound Sales Teams" />
-<meta property="og:description" content="Hershel Sigma AI fully manages your outbound dialer: auto-tuned dial pace, caller IDs guarded 24/7, and a closer brief for every appointment. Your team just sells and reaches far more of its list." />
+<meta property="og:title" content="Hershel Sigma AI | AI Contact Center &amp; Outbound Sales Platform" />
+<meta property="og:description" content="One platform for outbound calls, callbacks, new lead follow-up and appointment setting. AI runs the pace and protects your numbers. Fully managed." />
 <meta property="og:image" content="https://hershelsigma.ai/apple-touch-icon.png" />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Hershel Sigma AI | AI Dialer for High-Volume Outbound Sales Teams" />
-<meta name="twitter:description" content="Hershel Sigma AI fully manages your outbound dialer so your team just sells and reaches far more of its list." />
+<meta name="twitter:title" content="Hershel Sigma AI | AI Contact Center &amp; Outbound Sales Platform" />
+<meta name="twitter:description" content="One platform for outbound calls, callbacks, new lead follow-up and appointment setting. AI runs the pace and protects your numbers. Fully managed." />
 <meta name="twitter:image" content="https://hershelsigma.ai/apple-touch-icon.png" />
 <script type="application/ld+json">
 {
@@ -33,7 +33,7 @@
       "logo": "https://hershelsigma.ai/apple-touch-icon.png",
       "email": "info@hershelsigma.ai",
       "telephone": "+1-786-963-4340",
-      "description": "Maker of Hershel, an AI dialer for high-volume outbound sales and appointment-setting teams.",
+      "description": "Maker of Hershel, an AI contact center and outbound sales platform for B2B and B2C sales teams.",
       "founder": { "@type": "Person", "@id": "https://hershelsigma.ai/#nathan-yonash", "name": "Nathan Yonash", "jobTitle": "Founder" }
     },
     {
@@ -49,15 +49,18 @@
       "@id": "https://hershelsigma.ai/#software",
       "name": "Hershel Sigma AI",
       "applicationCategory": "BusinessApplication",
-      "applicationSubCategory": "AI dialer",
+      "applicationSubCategory": "AI contact center and outbound sales platform",
       "operatingSystem": "Web",
       "url": "https://hershelsigma.ai/",
-      "description": "An AI dialer built on a proven open-source dialing engine, then rebuilt around AI: its own rep console and manager screens, auto-tuned predictive dial pace, caller ID spam protection, and an AI closer brief for every appointment set.",
+      "description": "An AI contact center and outbound sales platform for B2B and B2C teams: outbound calls, callbacks, new lead follow-up and appointment setting, with an in-house rep console, manager dashboard and pacing AI on a dedicated cloud server per client.",
       "featureList": [
-        "AI dial-pace control: live drop rate, agent wait and dial level tuning",
-        "Caller ID health monitoring with automatic rotation of flagged numbers",
-        "Carrier problem alerts",
-        "AI closer briefs from call recordings, posted to your CRM"
+        "Agentic Manager: AI that sets the dial pace from live drop rate and rep wait time",
+        "Compliance Shield: caller ID monitoring with automatic replacement of flagged numbers",
+        "Real-time voicemail detection",
+        "Callbacks routed to reps with the lead's record on screen",
+        "Closable: AI closer briefs from appointment calls, posted to your CRM",
+        "REST API and webhooks for GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM",
+        "A dedicated cloud server for each client"
       ],
       "provider": { "@id": "https://hershelsigma.ai/#org" }
     }
@@ -176,16 +179,11 @@ section { scroll-margin-top: 72px; }
 .sec-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: end; margin-bottom: 56px; }
 .sec-head h2 { font-size: clamp(30px, 3.4vw, 44px); line-height: 1.08; letter-spacing: -.03em; font-weight: 480; }
 .sec-head p { font-size: 17px; color: var(--muted); max-width: 52ch; }
-.reach { margin: 0; display: grid; grid-template-columns: 150px minmax(0, 1fr) 80px; row-gap: 18px; column-gap: 24px; align-items: center; }
-.reach .lab { font-size: 15px; color: var(--muted); }
-.reach .lab.strong, .reach .val.strong { color: var(--ink); font-weight: 560; }
-.track { position: relative; height: 40px; border-radius: 6px; background: var(--sunken); overflow: hidden; }
-.track .band { position: absolute; top: 0; bottom: 0; left: 2%; width: 3%; background: var(--line-strong); }
-.track .fill { position: absolute; top: 0; bottom: 0; left: 0; width: 40%; background: var(--ink); border-radius: 6px 0 0 6px; }
-.track .tail { position: absolute; top: 0; bottom: 0; left: 40%; width: 6%; background: linear-gradient(90deg, color-mix(in srgb, var(--ink) 35%, transparent), transparent); }
-.reach .val { font-size: 22px; letter-spacing: -.02em; color: var(--muted); }
-.reach .axis { grid-column: 2; display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-top: -6px; }
-.reach figcaption { grid-column: 2 / 4; font-size: 13px; color: var(--muted); }
+.proof { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+.proof div { border-top: 1px solid var(--ink); padding-top: 22px; display: flex; flex-direction: column; gap: 8px; }
+.proof b { font-size: clamp(26px, 2.5vw, 32px); line-height: 1.1; letter-spacing: -.035em; font-weight: 480; color: var(--ink); margin-bottom: 14px; white-space: nowrap; }
+.proof h3 { font-size: 17px; letter-spacing: -.01em; }
+.proof p { font-size: 15px; color: var(--muted); max-width: 40ch; }
 .band-sec { margin-top: 128px; padding-block: 112px; background: var(--band); border-block: 1px solid var(--line); }
 .feature { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: center; }
 .feature + .feature { margin-top: 96px; }
@@ -433,9 +431,9 @@ html { scroll-padding-top: 44px; }
   .feature { gap: 28px; }
   .feature + .feature { margin-top: 72px; }
   .why { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: minmax(0, 1fr); }
   .steps li:not(:last-child)::after { display: none; }
-  .reach { grid-template-columns: 96px minmax(0, 1fr) 56px; column-gap: 14px; }
   .foot .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sec { padding-top: 96px; }
   .band-sec { margin-top: 96px; padding-block: 80px; }
@@ -457,6 +455,7 @@ html { scroll-padding-top: 44px; }
   .nav .wrap { gap: 16px; }
   .nav .btn-quiet { padding: 0 8px; }
   .why { grid-template-columns: minmax(0, 1fr); }
+  .proof { grid-template-columns: minmax(0, 1fr); }
   .foot .cols { grid-template-columns: minmax(0, 1fr); }
   .brief dl { grid-template-columns: 96px minmax(0, 1fr); }
   .ids th, .ids td { padding-inline: 12px; }
@@ -503,16 +502,16 @@ html { scroll-padding-top: 44px; }
 <main id="main">
   <section class="hero wrap" aria-labelledby="hero-title">
     <div class="hero-row">
-      <h1 id="hero-title">The managed outbound engine for your floor.</h1>
+      <h1 id="hero-title">The AI contact center and outbound sales platform.</h1>
       <div class="lede-col">
-        <p class="lede">Managed dialer AI that tunes pace, guards your numbers, and briefs every closer. <b>Fully managed, end to end.</b></p>
+        <p class="lede">Your team calls new leads, takes callbacks and books appointments in one place. AI sets the pace and looks after your phone numbers. <b>Fully managed, end to end.</b></p>
         <div class="cta"><a href="#contact" class="btn btn-ink btn-lg">Book a demo</a><a href="#platform" class="btn btn-line btn-lg">See the platform</a></div>
       </div>
     </div>
     <ul class="trust">
       <li><b>Reps pause at close</b>Nobody takes a call after your hours</li>
       <li><b>Every recording play logged</b>Who listened, and when</li>
-      <li><b>Your own dialer server</b>No other client dials from it</li>
+      <li><b>Your own cloud server</b>No other client runs on it</li>
       <li><b>Live status page</b><a href="https://status.hershelsigma.ai">status.hershelsigma.ai</a></li>
     </ul>
     <div class="frame"><div class="frame-screen" data-screen><div class="frame-scale" data-scale>
@@ -580,28 +579,28 @@ html { scroll-padding-top: 44px; }
 
   <section class="sec wrap" id="results" aria-labelledby="results-title">
     <div class="sec-head">
-      <h2 id="results-title">Reach the people a standard setup never will</h2>
-      <p>Most floors connect on just 2-5% of their list. Tuned, protected, and managed by Hershel Sigma, that climbs past 40% across list passes.</p>
+      <h2 id="results-title">Your reps talk. Hershel runs the rest.</h2>
+      <p>The work around each call happens on its own, from the moment a lead comes in to the closer's meeting.</p>
     </div>
-    <figure class="reach" id="contact-rate">
-      <span class="lab">Standard setup</span><div class="track" aria-hidden="true"><i class="band"></i></div><span class="val">2-5%</span>
-      <span class="lab strong">With Hershel</span><div class="track" aria-hidden="true"><i class="fill"></i><i class="tail"></i></div><span class="val strong">40%+</span>
-      <div class="axis" aria-hidden="true"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
-      <figcaption>Contact rate as a share of the list.</figcaption>
-    </figure>
+    <div class="proof">
+      <div><b>In seconds</b><h3>Speed to lead</h3><p>A new lead can ring a free rep within seconds of coming in, while you are still on their mind.</p></div>
+      <div><b>All shift</b><h3>Pace and rep wait time</h3><p>AI tunes the dial level through the day to keep reps in conversations and dropped calls under your limit.</p></div>
+      <div><b>On its own</b><h3>Caller ID rotation</h3><p>A number flagged as spam comes out of rotation, and a fresh one in the same area code takes its place.</p></div>
+      <div><b>Before they meet</b><h3>AI closer briefs</h3><p>The booking call is transcribed, summed up and posted to your CRM, so your closer walks in prepared.</p></div>
+    </div>
   </section>
 
   <section class="band-sec" id="platform" aria-labelledby="platform-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="platform-title">The platform behind your floor</h2>
-        <p>Two tools, one managed system. Hershel is an AI dialer built on a proven open-source dialing engine, then rebuilt around AI: its own rep console, its own manager screens, and AI that runs dial pace and caller IDs.</p>
+        <h2 id="platform-title">Built in-house, managed for you</h2>
+        <p>We build the rep console, the manager dashboard, the pacing AI and Compliance Shield ourselves. Each client gets a dedicated cloud server, and our team keeps it running.</p>
       </div>
 
       <article class="feature">
         <div class="f-copy">
           <h3>Agentic Manager</h3>
-          <p><b>Autonomous pace control.</b> Runs your drop percentage, dial level and wait times, and resets your lists. Always watching your floor, with in-depth reporting on your team's performance and feedback on how to improve your operation.</p>
+          <p><b>Autonomous pace control.</b> Runs your drop percentage, dial level and wait times, and resets your lists. You also get reporting on how each rep is doing and where the operation can improve.</p>
         </div>
         <div class="shot" aria-hidden="true">
           <div class="shot-h"><b>Dial level today</b><span>ROOFING-TX · sample</span></div>
@@ -617,7 +616,7 @@ html { scroll-padding-top: 44px; }
       <article class="feature flip">
         <div class="f-copy">
           <h3>Compliance Shield</h3>
-          <p><b>Always-on carrier protection.</b> Reads SIP responses and spam labels to identify burned numbers, then swaps them for numbers in the same area code, autonomously. Carrier errors are resolved automatically.</p>
+          <p><b>Always-on carrier protection.</b> Reads SIP responses and spam labels to identify burned numbers, then swaps them for numbers in the same area code. You see every swap.</p>
         </div>
         <div class="shot" aria-hidden="true">
           <div class="shot-h"><b>Caller IDs</b><span>48 of 51 in rotation · sample</span></div>
@@ -638,19 +637,19 @@ html { scroll-padding-top: 44px; }
   </section>
 
   <section class="sec wrap" id="benefits" aria-labelledby="benefits-title">
-    <div class="sec-head"><h2 id="benefits-title">More reach. More sales. Lower cost.</h2></div>
+    <div class="sec-head"><h2 id="benefits-title">What your team works with</h2></div>
     <div class="why">
-      <div><h3>Reach far more of your list</h3><p>Every tuned, protected number turns into more live conversations from the same leads.</p></div>
-      <div><h3>Sell more, grow faster</h3><p>More contacts mean more sets, more closes, and a business that scales quicker.</p></div>
-      <div><h3>Cheaper than a human manager</h3><p>Runs the dialer around the clock, more efficiently than a person ever could, at a fraction of the cost.</p></div>
-      <div><h3>Grows with your business</h3><p>An AI custom-fit to your floor that scales the moment your needs do.</p></div>
+      <div><h3>One rep console</h3><p>Calls, callbacks, scripts and bookings are on one screen, so reps stay in the conversation.</p></div>
+      <div><h3>Callbacks that reach a rep</h3><p>A lead who calls back goes to the next free rep, with their record on screen.</p></div>
+      <div><h3>Fewer voicemails for reps</h3><p>Detection listens as each call connects, so reps spend more of the day with people.</p></div>
+      <div><h3>Live listening and reports</h3><p>Managers can hear a live call from the dashboard, play back recordings and see how each rep is doing.</p></div>
     </div>
   </section>
 
   <section class="wrap" id="pricing" aria-labelledby="pricing-title">
     <div class="pricing">
       <h2 id="pricing-title">Simple per seat pricing.</h2>
-      <p>One price per rep login. Fully managed, on your own dedicated dialer server. You get your exact price on a 30 minute demo.</p>
+      <p>One price per rep login. Fully managed, on your own dedicated cloud server. You get your exact price on a 30 minute demo.</p>
       <button type="button" class="salestrip" data-sale><span class="eyebrow">Founding sale</span><span class="big">Your first week of dialing is free.</span><span class="pts">Setup waived. Half price for 3 months. Ends Dec 31.</span><span class="go">Reserve your server</span></button>
       <div class="plans">
         <article class="plan">
@@ -670,8 +669,8 @@ html { scroll-padding-top: 44px; }
         <article class="plan">
           <h3>Enterprise</h3>
           <p class="amt"><span class="ent">20+ seats</span></p>
-          <p class="was">Pricing built around your floor.</p>
-          <p class="note">Larger floors, more than one site, or special requirements.</p>
+          <p class="was">Pricing built around your team.</p>
+          <p class="note">Larger teams, more than one site, or special requirements.</p>
           <a href="mailto:info@hershelsigma.ai?subject=Hershel%20Enterprise%20(20%2B%20seats)" class="btn btn-line btn-lg">Contact us</a>
         </article>
       </div>
@@ -714,8 +713,8 @@ html { scroll-padding-top: 44px; }
           <div class="expect">
             <h4>On the demo</h4>
             <ul>
-              <li>A walk through how Hershel would run dial pace, number health and call notes on your floor</li>
-              <li>Your per seat price for your floor size</li>
+              <li>A walk through how Hershel would run your calls, callbacks and phone numbers</li>
+              <li>Your price per seat</li>
             </ul>
           </div>
         </div>
@@ -723,9 +722,9 @@ html { scroll-padding-top: 44px; }
       </form>
     </div>
     <div class="also">
-      <h2>Let us automate your business.</h2>
-      <p>Beyond the dialer, the rest of your operation can be automated as well. We're pretty good at it.</p>
-      <a href="mailto:info@hershelsigma.ai?subject=Automating%20my%20business" class="btn btn-line btn-lg">Email info@hershelsigma.ai</a>
+      <h2>Connect it to the CRM you already use.</h2>
+      <p>Hershel connects to GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM through our REST API and webhooks. If a workflow around it needs custom work, we scope it, build it and support it.</p>
+      <a href="mailto:info@hershelsigma.ai?subject=Connecting%20our%20CRM" class="btn btn-line btn-lg">Ask about your CRM</a>
     </div>
   </section>
 </main>
@@ -741,16 +740,16 @@ html { scroll-padding-top: 44px; }
 <footer class="foot">
   <div class="wrap">
     <div class="cols">
-      <div class="brand"><a href="#top" class="wordmark" aria-label="Hershel Sigma AI, back to top"><b>H<span>Σ</span>RSHEL</b></a><p>Managed Dialer AI for high-volume outbound sales teams.</p></div>
+      <div class="brand"><a href="#top" class="wordmark" aria-label="Hershel Sigma AI, back to top"><b>H<span>Σ</span>RSHEL</b></a><p>AI contact center and outbound sales platform.</p></div>
       <div><h2>Platform</h2><ul><li><a href="#platform">Agentic Manager</a></li><li><a href="#platform">Compliance Shield</a></li></ul></div>
-      <div><h2>Guides</h2><ul><li><a href="/ai-dialer">What is an AI dialer?</a></li><li><a href="/predictive-dialer">What is a predictive dialer?</a></li><li><a href="/managed-dialer">What is a managed dialer?</a></li><li><a href="/solar-dialer">AI dialer for solar</a></li><li><a href="/power-dialer-vs-predictive-dialer">Power dialer vs predictive dialer</a></li><li><a href="/spam-likely">Spam Likely calls</a></li><li><a href="/dial-level-calculator">Dial level calculator</a></li></ul></div>
-      <div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="#results">Results</a></li><li><a href="#pricing">Pricing</a></li><li><a href="mailto:info@hershelsigma.ai">Contact</a></li><li><a href="/support">Support</a></li><li><a href="https://status.hershelsigma.ai">Status</a></li></ul></div>
-      <div><h2>Legal</h2><ul><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="/security">Security</a></li><li><a href="terms-and-conditions">Terms and Conditions</a></li></ul></div>
+      <div><h2>Guides</h2><ul><li><a href="/ai-dialer">What is an AI dialer?</a></li><li><a href="/predictive-dialer">What is a predictive dialer?</a></li><li><a href="/managed-dialer">What is a managed dialer?</a></li><li><a href="/solar-dialer">AI dialer for solar</a></li><li><a href="/power-dialer-vs-predictive-dialer">Power dialer vs predictive dialer</a></li><li><a href="/spam-likely">Spam Likely calls</a></li><li><a href="/dial-level-calculator">Dial level calculator</a></li><li><a href="/vicidial-alternative">Hershel Sigma vs ViciDial</a></li></ul></div>
+      <div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/sigma-voice">Sigma Voice</a></li><li><a href="#pricing">Pricing</a></li><li><a href="mailto:info@hershelsigma.ai">Contact</a></li><li><a href="/support">Support</a></li><li><a href="https://status.hershelsigma.ai">Status</a></li></ul></div>
+      <div><h2>Legal</h2><ul><li><a href="/terms">Terms of Service</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/security">Security</a></li><li><a href="/terms-and-conditions">Terms and Conditions</a></li></ul></div>
     </div>
     <div class="legal">
       <span>© 2026 Hershel Sigma LLC. All rights reserved.</span>
       <div class="legal-r">
-        <span>Hershel Sigma LLC · info@hershelsigma.ai · <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate Sigma Voice LLC provides Hershel's phone lines.</span>
+        <span>Hershel Sigma LLC · info@hershelsigma.ai · <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate <a href="/sigma-voice">Sigma Voice LLC</a> provides Hershel's phone lines.</span>
         <div class="theme" role="group" aria-label="Color theme">
           <button type="button" data-theme-set="light" aria-pressed="true"><svg class="i"><use href="#i-sun"></use></svg>Light</button>
           <button type="button" data-theme-set="dark" aria-pressed="false"><svg class="i"><use href="#i-moon"></use></svg>Dark</button>
