@@ -1,7 +1,7 @@
 /* guides share the homepage's look, tuned for reading: light by default, data-theme="dark" from the footer switch */
 :root{
   --page:#FFFFFF; --surface:#FFFFFF; --sunken:#F4F4F6;
-  --line:#E5E5E8; --line-strong:#D3D3D8;
+  --line:#E5E5E8; --line-strong:#D3D3D8; --field:#8A8A93;
   --ink:#0E0E10; --text:#2B2B30; --muted:#64646C; --faint:#9B9BA3;
   --brand:#E4002B; --on-ink:#FFFFFF;
   --rim:0 0 #0000;
@@ -11,7 +11,7 @@
 }
 :root[data-theme="dark"]{
   --page:#08090A; --surface:#0F1012; --sunken:#16171A;
-  --line:rgba(255,255,255,.075); --line-strong:rgba(255,255,255,.13);
+  --line:rgba(255,255,255,.075); --line-strong:rgba(255,255,255,.13); --field:#666A73;
   --ink:#F4F5F6; --text:#CACCD1; --muted:#8B9099; --faint:#5B5F67;
   --brand:#FF2D4F; --on-ink:#08090A;
   --rim:inset 0 1px 0 rgba(255,255,255,.045);
@@ -28,7 +28,7 @@ a{color:inherit}
 
 header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--page) 86%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
 nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{font-weight:640;font-stretch:112%;font-size:17px;letter-spacing:.07em;text-decoration:none;white-space:nowrap;color:var(--ink)}
+.brand{font-weight:640;font-stretch:112%;font-size:17px;letter-spacing:.07em;text-decoration:none;white-space:nowrap;color:var(--ink);padding-block:8px}
 .brand .sig{color:var(--brand)}
 .brand-sub{display:none}
 .navcta{display:flex;align-items:center;gap:8px;white-space:nowrap}
@@ -73,13 +73,20 @@ th{background:var(--sunken);font-weight:560;font-size:13px;color:var(--muted)}
 td{color:var(--text);line-height:1.55}
 tr:last-child td{border-bottom:0}
 td:first-child{font-weight:560;color:var(--ink)}
+/* phones: the row label stays put while the columns scroll under it */
+@media(max-width:760px){
+  table{font-size:14px;border-collapse:separate;border-spacing:0}
+  th,td{padding:11px 14px}
+  th:first-child,td:first-child{position:sticky;left:0;z-index:1;width:116px;min-width:116px;border-right:1px solid var(--line)}
+  td:first-child{background:var(--surface)}
+}
 
 /* dial level calculator (/dial-level-calculator) */
 .calc{margin-top:28px;padding:22px 24px 24px;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--rim)}
 .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px 20px}
 .calc label{display:block;font-size:14px;font-weight:560;color:var(--ink)}
 .calc label span{display:block;margin-top:2px;font-size:13px;font-weight:400;color:var(--muted);line-height:1.4}
-.calc input{display:block;width:100%;margin-top:8px;height:40px;padding:0 12px;border:1px solid var(--line-strong);border-radius:8px;background:var(--page);color:var(--ink);font:inherit;font-size:16px;font-variant-numeric:tabular-nums}
+.calc input{display:block;width:100%;margin-top:8px;height:40px;padding:0 12px;border:1px solid var(--field);border-radius:8px;background:var(--page);color:var(--ink);font:inherit;font-size:16px;font-variant-numeric:tabular-nums}
 .calc input:focus{outline:2px solid var(--ink);outline-offset:1px}
 .calc-out{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 20px}
 .calc-out div{font-size:13px;color:var(--muted)}
@@ -116,7 +123,7 @@ td:first-child{font-weight:560;color:var(--ink)}
 
 footer{padding:40px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:16px 32px;flex-wrap:wrap}
-.foot a{display:inline-block;color:var(--muted);text-decoration:none;margin-right:18px}
+.foot a{display:inline-block;padding-block:3px;color:var(--muted);text-decoration:none;margin-right:18px}
 .foot a[href="/sigma-voice"]{margin-right:0}
 .foot a:hover{color:var(--ink)}
 .theme{display:inline-flex;gap:2px;padding:2px;margin-left:16px;vertical-align:middle;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
