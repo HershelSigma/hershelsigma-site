@@ -18,6 +18,24 @@
   const more = form.querySelector('[data-more]');
   const v = (name) => form.elements[name].value.trim();
 
+  // the api's own rules (zod's email check, trimmed names): the browser lets "name@company" and a
+  // name of spaces through, and the api then refuses the whole form
+  const EMAIL = /^(?!\.)(?!.*\.\.)([A-Z0-9_'+\-.]*)[A-Z0-9_+-]@([A-Z0-9][A-Z0-9-]*\.)+[A-Z]{2,}$/i;
+  const checks = {
+    email: [(s) => EMAIL.test(s), 'Enter your full work email, like name@company.com.'],
+    firstName: [(s) => s.length > 0, 'Enter your first name.'],
+    lastName: [(s) => s.length > 0, 'Enter your last name.'],
+  };
+  const passes = (names) => names.every((name) => {
+    const [ok, message] = checks[name];
+    const field = form.elements[name];
+    field.setCustomValidity(ok(v(name)) ? '' : message);
+    return field.reportValidity();
+  });
+  Object.keys(checks).forEach((name) => {
+    form.elements[name].addEventListener('input', () => form.elements[name].setCustomValidity(''));
+  });
+
   // two steps: the email alone, then the name and phone. Without this script every field shows
   // at once. A disabled fieldset skips the browser's required checks, so Enter on the email moves on.
   const showStep = (n) => {
@@ -34,11 +52,13 @@
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (onStep === 1) {
+      if (!passes(['email'])) return;
       onStep = 2;
       showStep(2);
       form.elements.firstName.focus();
       return;
     }
+    if (!passes(['email', 'firstName', 'lastName'])) return;
     const body = {
       firstName: v('firstName'),
       lastName: v('lastName'),
