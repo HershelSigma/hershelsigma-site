@@ -33,7 +33,7 @@
       "@id": "https://hershelsigma.ai/security#page",
       "url": "https://hershelsigma.ai/security",
       "name": "Security at Hershel Sigma AI",
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-12-04",
       "about": { "@id": "https://hershelsigma.ai/#org" },
       "isPartOf": { "@id": "https://hershelsigma.ai/#website" }
     },
@@ -66,12 +66,12 @@
   <div class="crumbs"><a href="/">Hershel Sigma AI</a> / Security</div>
   <div class="eyebrow">Trust</div>
   <h1>Security</h1>
-  <p class="byline">Hershel Sigma LLC &middot; Updated <time datetime="2026-10-26">October 26, 2026</time></p>
+  <p class="byline">Hershel Sigma LLC &middot; Updated <time datetime="2026-12-04">December 4, 2026</time></p>
 
   <p class="answer">This is how we protect what you put into Hershel: your leads, your call records and the accounts you connect to it. We only list what is in place today. If you don't see something here, don't assume we do it.</p>
 
   <h2>Your own dialer server</h2>
-  <p>Every client dials from its own dedicated dialer server. Your leads, call records and recordings are kept on that server, and no other client dials from it.</p>
+  <p>Every client dials from its own dedicated dialer server. Your leads, call records and recordings are kept on that server, with an encrypted backup copy stored at Cloudflare. No other client dials from it.</p>
 
   <h2>Clients are walled off from each other</h2>
   <p>Every account in Hershel belongs to one or more organizations. Before the platform reads or changes anything, it checks that the person asking is a member of that organization, and our database reads are limited to that organization's data. A manager at one company can't open another company's campaigns, reps or reports.</p>
@@ -93,6 +93,7 @@
 
   <h2>Backups</h2>
   <p>The platform database is backed up every night. Each backup is encrypted (AES-256) before it leaves the machine that makes it, then stored with Cloudflare.</p>
+  <p>Your dialer server is backed up every night too, including your leads, call records and recordings. Each backup is encrypted on your server before it goes to Cloudflare.</p>
 
   <h2>Who on our side can see your data</h2>
   <p>We run Hershel for you as a managed service, so our own team can see your account. We use that access to set up, run, fix and support your dialer. Everyone on our side who has it signs in with an admin account, and admin accounts require two-step login.</p>
