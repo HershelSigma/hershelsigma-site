@@ -109,6 +109,24 @@
   const eastern = (opts) => new Intl.DateTimeFormat('en-US', { ...opts, timeZone: 'America/New_York' });
   const dayLabel = eastern({ weekday: 'short', month: 'short', day: 'numeric' });
   const timeLabel = eastern({ hour: 'numeric', minute: '2-digit' });
+  // the visitor's own clock, so nobody books 11 ET thinking it is 11 where they are
+  const localTime = new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit' });
+  const localZone = (() => {
+    try {
+      return new Intl.DateTimeFormat('en-US', { timeZoneName: 'longGeneric' }).formatToParts(new Date()).find((p) => p.type === 'timeZoneName')?.value || '';
+    } catch {
+      return '';
+    }
+  })();
+  const yours = (start) => {
+    const d = new Date(start);
+    const mine = localTime.format(d);
+    return mine === timeLabel.format(d) ? '' : `${mine} your time${localZone ? `, ${localZone}` : ''}`;
+  };
+  const withYours = (label, start) => {
+    const mine = start ? yours(start) : '';
+    return mine ? `${label} (${mine})` : label;
+  };
   let token = null;
   let picked = null;
 
@@ -128,17 +146,20 @@
   const showDay = (slots) => {
     picked = null;
     go.hidden = true;
-    times.replaceChildren(...slots.map((s) => chip(timeLabel.format(new Date(s.start)), () => {
+    times.replaceChildren(...slots.map((s) => chip(`${timeLabel.format(new Date(s.start))} ET`, () => {
       picked = s;
       go.textContent = `Book ${s.label}`;
       go.hidden = false;
+      const mine = yours(s.start);
+      note.textContent = mine ? `That is ${mine}.` : '';
+      note.hidden = !mine;
     })));
   };
 
-  const finish = (when) => {
+  const finish = (when, start) => {
     book.querySelectorAll('h4, .sub').forEach((el) => { el.hidden = true; });
     pick.hidden = true;
-    booked.textContent = `Booked: ${when}. A calendar invite with a Google Meet link is on its way to ${v('email')}.`;
+    booked.textContent = `Booked: ${withYours(when, start)}. A calendar invite with a Google Meet link is on its way to ${v('email')}.`;
     booked.hidden = false;
     next.hidden = true;
   };
@@ -184,7 +205,8 @@
         body: JSON.stringify({ bookingToken: token, start: slot.start }),
       });
       const out = await res.json().catch(() => ({}));
-      if (res.ok || out.error === 'already_booked') return finish(out.label);
+      if (res.ok) return finish(out.label, slot.start);
+      if (out.error === 'already_booked') return finish(out.label);
       if (out.error === 'slot_taken') return await offerTimes(token, 'That time just went. Pick another.');
       throw new Error(`demo booking failed: ${res.status}`);
     } catch (err) {
