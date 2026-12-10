@@ -45,7 +45,7 @@ Fully managed. Pricing is per seat, with a 3 seat minimum: one rate for 1 to 10 
 
 - [Home](https://hershelsigma.ai/): what Hershel Sigma AI does and how it works
 - [About](https://hershelsigma.ai/about): the company behind Hershel (Hershel Sigma LLC, founder Nathan Yonash), and how the name is spelled: Hershel, with no c (often mistyped as Herschel Sigma)
-- [Sigma Voice](https://hershelsigma.ai/sigma-voice): the affiliated voice service provider behind Hershel phone lines, with its FCC registrations, customer verification and compliance contact
+- [Sigma Voice](https://hershelsigma.ai/sigma-voice): the affiliated voice service provider behind Hershel phone lines, with its customer verification and compliance contact
 - [Terms and Conditions](https://hershelsigma.ai/terms-and-conditions)
 - [Privacy Policy](https://hershelsigma.ai/privacy)
 - [Security](https://hershelsigma.ai/security): how client data is protected in Hershel: a dedicated dialer server per client, encrypted keys and backups, the audit log, two-step login for admin accounts, and the providers that run it
