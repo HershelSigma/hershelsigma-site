@@ -28,7 +28,7 @@ Teams above 20 seats get Enterprise pricing.
 
 ## Pricing
 
-Fully managed. Pricing is per seat, with a 3 seat minimum: one rate for 1 to 10 seats, a lower rate on each seat from 11 to 20, and Enterprise pricing above 20. A seat is one rep login. Paying yearly costs less. Calling minutes are billed through your own carrier or the affiliate Sigma Voice. Founding sale through December 31: first week of dialing free, setup waived and half price for your first 3 months. Get an exact price on a demo at https://hershelsigma.ai/#contact, or email info@hershelsigma.ai for Enterprise.
+Fully managed. Pricing is per seat, with a 3 seat minimum: one rate for 1 to 10 seats, a lower rate on each seat from 11 to 20, and Enterprise pricing above 20. A seat is one rep login. Paying yearly costs less. Calling minutes are billed through your own carrier or the affiliate Sigma Voice. Founding sale through December 31: first week of dialing free, setup waived and half price for your first month. Get an exact price on a demo at https://hershelsigma.ai/#contact, or email info@hershelsigma.ai for Enterprise.
 
 ## Guides
 
