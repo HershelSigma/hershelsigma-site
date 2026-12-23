@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="robots" content="noindex" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<title>Book a time with Preston Shreeve</title>
+<meta name="description" content="Dialers - Callcenters - Leads - Consulting &amp; Training" />
+<meta property="og:title" content="Book a time with Preston Shreeve" />
+<meta property="og:description" content="Dialers - Callcenters - Leads - Consulting &amp; Training" />
+<meta property="og:image" content="https://hershelsigma.ai/assets/preston/photo.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600&family=Caveat:wght@700&family=Mona+Sans:wdth,wght@100..115,400..650&display=swap" rel="stylesheet" />
+<style>
+:root { --ink:#2D2D2D; --line:#E0E0E0; --bad:#C42118; color-scheme: light; }
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body, h1, h2, p { margin: 0; }
+body { font-family: Assistant, ui-sans-serif, -apple-system, 'Segoe UI', sans-serif; font-size: 16px; line-height: 24px; color: var(--ink); background: #fff; }
+button, input, textarea { font: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid #1D9BF0; outline-offset: 3px; }
+.page { width: 100%; background: #fff; overflow: hidden; }
+.cover { display: block; width: 100%; height: auto; aspect-ratio: 500 / 454; object-fit: cover; object-position: 0 50%; }
+.logo { display: block; width: 104px; height: 104px; margin: -52px auto 0; border-radius: 50%; position: relative; }
+.who { text-align: center; padding: 13px 18px 0; }
+h1 { font-size: 24px; line-height: 30px; font-weight: 600; }
+h1 svg { width: 18px; height: 18px; fill: #1D9BF0; margin-left: 4px; }
+.who p { font-size: 14px; line-height: 21px; margin-top: 5px; }
+.social { display: flex; justify-content: center; gap: 4px; margin-top: 8px; }
+.social a { width: 44px; height: 44px; display: grid; place-items: center; color: var(--ink); }
+.social svg { width: 24px; height: 24px; fill: currentColor; }
+.site { padding: 18px 18px 32px; text-align: center; border-bottom: 1px solid var(--line); }
+.site p { font-weight: 600; max-width: 354px; margin: 0 auto 20px; padding: 0 8px; }
+.btn { display: flex; align-items: center; justify-content: center; width: 100%; border: 0; border-radius: 27px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 600; letter-spacing: .1px; text-decoration: none; cursor: pointer; }
+.btn:hover { background: #444; }
+.btn:disabled { opacity: .6; cursor: default; }
+.site .btn { height: 54px; }
+.hershel { position: relative; }
+.hershel .btn { height: 60px; border-radius: 30px; }
+.hershel b { font-family: 'Mona Sans', ui-sans-serif, sans-serif; font-weight: 640; font-stretch: 112%; letter-spacing: .07em; font-size: 22px; line-height: 1; }
+.hershel b span { color: #FF2D4F; }
+.new svg { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.hershel { padding-top: 34px; }
+.new { position: absolute; right: 14px; top: -8px; display: flex; align-items: flex-start; gap: 4px; pointer-events: none; }
+.new svg { width: 26px; height: 34px; stroke-width: 2.4; margin-top: 8px; }
+.new { color: #E4002B; font: 700 24px/24px Caveat, cursive; }
+.hershel .btn { background: #0E0E10; }
+.connect { padding: 32px 18px 56px; }
+.connect h2 { font-size: 14px; line-height: 21px; font-weight: 600; text-align: center; margin-bottom: 16px; }
+.connect h3 { font-size: 14px; line-height: 21px; font-weight: 600; margin: 0 0 6px; }
+.small { font-size: 12px; line-height: 18px; }
+form { display: grid; gap: 15px; margin-top: 12px; }
+form input, form textarea { width: 100%; height: 44px; padding: 0 13px; border: 1px solid var(--line); border-radius: 4px; background: #fff; color: #000; outline: none; }
+form textarea { display: block; height: 122px; padding: 10px 13px; resize: vertical; }
+form input:focus, form textarea:focus { border-color: var(--ink); }
+::placeholder { color: #757575; opacity: 1; font-size: 14px; }
+form .btn { height: 44px; }
+.oops { font-size: 14px; color: var(--bad); }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.done { text-align: center; padding: 24px 0; }
+.done h3 { font-size: 20px; line-height: 28px; outline: none; }
+.page { padding-bottom: 8px; }
+.me { display: block; width: 104px; height: 104px; margin: 36px auto 0; border-radius: 50%; object-fit: cover; object-position: 50% 18%; }
+.when { display: grid; gap: 12px; margin-bottom: 24px; }
+.when h2 { margin: 0; text-align: left; }
+.when .chips + h2 { margin-top: 16px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 22px; background: #fff; color: var(--ink); font-size: 14px; font-weight: 600; cursor: pointer; }
+.chip:hover { border-color: var(--ink); }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.chip[aria-pressed="true"]:hover { background: #444; }
+.zone { font-size: 14px; line-height: 21px; }
+.none { text-align: center; display: grid; gap: 16px; }
+.none .btn { height: 54px; }
+@media (min-width: 600px) {
+  body { background: #C0C0C0; padding: 50px 0; }
+  .page { width: 500px; margin: 0 auto; border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+  .site p { font-size: 18px; line-height: 27px; }
+  .btn, .connect h2, .connect h3 { font-size: 16px; }
+  .connect .intro { font-size: 14px; line-height: 21px; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <img class="me" src="/assets/preston/photo.jpg" width="402" height="570" alt="Preston Shreeve" />
+  <div class="who"><h1>Book a time with Preston</h1></div>
+  <section class="connect" data-book>
+    <p class="zone" data-loading>Loading times...</p>
+    <form data-form hidden>
+      <div class="when">
+        <h2 id="day">Pick a day</h2>
+        <div class="chips" data-days role="group" aria-labelledby="day"></div>
+        <h2 id="time">Pick a time (Eastern)</h2>
+        <div class="chips" data-times role="group" aria-labelledby="time"></div>
+        <p class="zone" data-local aria-live="polite" hidden></p>
+      </div>
+      <input type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required maxlength="80" />
+      <input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required maxlength="254" />
+      <input type="tel" name="phone" placeholder="Phone" aria-label="Phone" inputmode="tel" autocomplete="tel-national" required />
+      <div class="hp" aria-hidden="true"><label>Company website<input type="text" name="company_website" tabindex="-1" autocomplete="off" /></label></div>
+      <p class="small">By booking, you are providing your data to Preston Shreeve, who may contact you for marketing purposes.</p>
+      <p class="oops" data-oops role="alert" hidden></p>
+      <button class="btn" type="submit" disabled>Pick a time</button>
+    </form>
+    <div class="none" data-none hidden>
+      <p>No open times right now.</p>
+      <a class="btn" href="/preston">Leave your details</a>
+    </div>
+    <div class="done" data-done hidden>
+      <h3 tabindex="-1">You're booked.</h3>
+      <p data-done-when></p>
+    </div>
+  </section>
+</main>
+<script src="/assets/book-preston.js" defer></script>
+</body>
+</html>
