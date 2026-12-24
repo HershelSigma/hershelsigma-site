@@ -95,8 +95,8 @@ form .btn { height: 44px; }
     </div>
   </section>
   <section class="connect">
-    <a class="btn book" href="/book-preston">Book a time with me</a>
-    <h2>Or leave your contact details</h2>
+    <a class="btn book" href="/book-preston" data-book-link hidden>Book a time with me</a>
+    <h2 data-form-head>Leave your contact details</h2>
     <h3>Let's Connect!</h3>
     <p class="small intro">Whether you need leads, consulting, dialer/callcenter setup, training, or help improving your operation, reach out below and we'll be in touch soon.</p>
     <form data-bio-lead>
@@ -116,5 +116,13 @@ form .btn { height: 44px; }
   </section>
 </main>
 <script src="/assets/bio-lead.js" defer></script>
+<script>
+  // the booking button shows only while Preston's calendar is connected and has an open time
+  fetch('https://api.hershelsigma.ai/public/website/preston-slots').then((r) => r.json()).then(({ slots }) => {
+    if (!slots.length) return;
+    document.querySelector('[data-book-link]').hidden = false;
+    document.querySelector('[data-form-head]').textContent = 'Or leave your contact details';
+  }).catch(() => {});
+</script>
 </body>
 </html>
