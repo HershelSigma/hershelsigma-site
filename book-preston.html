@@ -99,7 +99,7 @@ form .btn { height: 44px; }
         <p class="zone" data-local aria-live="polite" hidden></p>
       </div>
       <input type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required maxlength="80" />
-      <input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required maxlength="254" />
+      <input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required maxlength="254" pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}" title="Enter a full email, like name@company.com" />
       <input type="tel" name="phone" placeholder="Phone" aria-label="Phone" inputmode="tel" autocomplete="tel-national" required />
       <div class="hp" aria-hidden="true"><label>Company website<input type="text" name="company_website" tabindex="-1" autocomplete="off" /></label></div>
       <p class="small">By booking, you are providing your data to Preston Shreeve, who may contact you for marketing purposes.</p>
