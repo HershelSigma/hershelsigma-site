@@ -7,8 +7,8 @@ Hershel Sigma builds the rep console, the manager dashboard, the pacing AI and t
 ## What it does
 
 - **Predictive and power dialing:** dial ahead for the whole floor, or give each rep up to 4 lines of their own.
-- **AI Manager (AI pacing):** reads live calls and sets the dial pace so reps talk to as many people as possible while the drop rate stays under the limit the team sets. It also resets lists and reports on rep performance.
-- **The Shield (caller ID protection):** watches every outbound number for spam labels and carrier refusals, replaces flagged numbers with ones in the same area code, and catches carrier problems that standard call records miss.
+- **AI Manager (AI pacing):** reads live calls and sets the dial pace so reps talk to as many people as possible while the drop rate stays under the limit the team sets. It also resets lead lists, runs custom calling sequences that Hershel Sigma sets up with the client, and reports on rep performance.
+- **The Shield (caller ID protection):** balances calls across the numbers a floor dials from, matches each lead to a number in their own area code or the nearest one, and monitors SIP responses and answer rates to flag numbers. Flagged numbers are automatically swapped for new ones in the same area code (on Telnyx and Twilio). It also catches carrier problems that standard call records miss.
 - **Voicemail detection (AMD):** Hershel Sigma built its AMD in-house to tell a person from a recording. It caught up to 97.4% of voicemails across more than 1.1 million live client calls. On one floor, over eight dialing days, with the leads split between the two, reps got 19 voicemails in every 100 calls they took, against 43 with standard AMD.
 - **Command:** a manager asks "why are reps waiting?" and gets the cause (pace, lists, reps, caller IDs or carrier) and the fix to approve.
 - **Callbacks and new leads:** a lead who calls back rings the team with their record on screen, and new web leads go straight into the calling list.
