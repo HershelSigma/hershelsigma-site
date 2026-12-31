@@ -36,7 +36,7 @@
       "logo": "https://hershelsigma.ai/apple-touch-icon.png",
       "email": "info@hershelsigma.ai",
       "telephone": "+1-786-963-4340",
-      "description": "Maker of Hershel, a managed AI contact center and outbound sales platform for B2B and B2C sales teams of 5 to 50+ seats.",
+      "description": "Maker of Hershel, a managed AI contact center and outbound sales platform for small to mid-sized B2B and B2C sales teams.",
       "founder": { "@type": "Person", "@id": "https://hershelsigma.ai/#nathan-yonash", "name": "Nathan Yonash", "jobTitle": "Founder" }
     },
     {
@@ -59,14 +59,15 @@
       "image": "https://hershelsigma.ai/assets/og.png",
       "audience": {
         "@type": "BusinessAudience",
-        "audienceType": "Sales teams of 5 to 50+ seats in home services, roofing, insurance and B2B or financial sales"
+        "audienceType": "Small to mid-sized sales teams in home services, roofing, insurance and B2B or financial sales"
       },
       "featureList": [
-        "Agentic Manager: AI that sets the dial pace from live drop rate and rep wait time",
-        "Compliance Shield: caller ID monitoring with automatic replacement of flagged numbers",
+        "AI Manager: AI that sets the dial pace from live drop rate and rep wait time, all day",
+        "The Shield: caller ID monitoring with automatic replacement of flagged numbers",
         "Predictive dialer and power dialer",
         "CRM: contacts, call history with recordings, deals and a calendar",
-        "Real-time voicemail detection",
+        "In-house AMD (voicemail detection): up to 97.4% of voicemails caught, measured across more than 1.1 million live client calls",
+        "Command: ask why reps are waiting and get the cause and the fix",
         "Callbacks routed to reps with the lead's record on screen",
         "Closable: AI closer briefs from appointment calls, posted to your CRM",
         "REST API and webhooks for GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM",
@@ -188,6 +189,7 @@ svg.i { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor;
 
 /* sections */
 section { scroll-margin-top: 72px; }
+.feature { scroll-margin-top: 104px; }
 .sec { padding-top: 112px; }
 .sec-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: end; margin-bottom: 56px; }
 .sec-head h2 { font-size: clamp(30px, 3.4vw, 44px); line-height: 1.08; letter-spacing: -.03em; font-weight: 480; }
@@ -236,6 +238,51 @@ section { scroll-margin-top: 72px; }
 .why h3 { font-size: 17px; letter-spacing: -.01em; }
 .why p { font-size: 15px; color: var(--muted); }
 .feature + .why { margin-top: 88px; }
+.show + .show, .show + .feature { margin-top: 128px; }
+.show { scroll-margin-top: 104px; }
+.show .sec-head { margin-bottom: 32px; }
+.show .why { margin-top: 36px; }
+.graphic { position: relative; isolation: isolate; height: 470px; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); box-shadow: var(--rim), var(--shadow-lg); --tick: rgba(14, 14, 16, .22); }
+:root[data-theme="dark"] .graphic { background: #08090A; color: #F4F5F6; border-color: rgba(255, 255, 255, .1); --tick: rgba(255, 255, 255, .3); }
+.graphic canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.graphic i { position: absolute; width: 14px; height: 14px; border: 0 solid var(--tick); }
+.graphic i:nth-of-type(1) { top: 12px; left: 12px; border-width: 1px 0 0 1px; } .graphic i:nth-of-type(2) { top: 12px; right: 12px; border-width: 1px 1px 0 0; }
+.graphic i:nth-of-type(3) { bottom: 12px; left: 12px; border-width: 0 0 1px 1px; } .graphic i:nth-of-type(4) { bottom: 12px; right: 12px; border-width: 0 1px 1px 0; }
+.graphic .big { position: absolute; left: 4.5%; top: 36px; display: flex; align-items: flex-end; gap: 14px; font-size: 19px; line-height: 1.32; font-weight: 520; }
+.graphic .big b { font-size: 104px; line-height: .86; font-weight: 640; letter-spacing: -.045em; }
+.graphic .legend { position: absolute; left: 4.5%; bottom: 20px; display: flex; gap: 18px; font-size: 12px; opacity: .72; }
+.graphic .legend span { display: inline-flex; align-items: center; gap: 8px; }
+.graphic .legend em { width: 8px; height: 8px; border-radius: 50%; background: currentColor; opacity: .85; }
+.graphic small { position: absolute; right: 30px; top: 24px; font-size: 12px; opacity: .55; }
+.why.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sec-head p a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
+.f-copy .src { font-size: 13px; }
+.heard { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+.heard li { display: grid; grid-template-columns: 120px minmax(0, 1fr) auto; gap: 20px; align-items: center; padding: 16px 20px; border-bottom: 1px solid var(--line); }
+.heard li:last-child { border-bottom: 0; }
+.heard b { display: inline-flex; align-items: center; gap: 8px; font-weight: 520; color: var(--ink); white-space: nowrap; }
+.wave { width: 120px; height: 28px; fill: var(--faint); }
+.heard li:has(.dot:not(.idle)) .wave { fill: var(--ok); }
+@media (prefers-reduced-motion: no-preference) {
+  .wave rect { transform-box: fill-box; transform-origin: center; animation: talk 1.6s ease-in-out infinite alternate; }
+  .wave rect:nth-child(3n) { animation-delay: -.5s; } .wave rect:nth-child(4n+1) { animation-delay: -1.1s; }
+  @keyframes talk { from { transform: scaleY(.7); } to { transform: scaleY(1); } }
+}
+.versus, .versus tbody, .versus tr, .versus th, .versus td { display: block; }
+.versus thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.versus tr { padding: 18px 20px 20px; border-bottom: 1px solid var(--line); }
+.versus tbody tr:last-child { border-bottom: 0; }
+.versus tbody th { font-variant-numeric: normal; margin-bottom: 12px; text-align: left; font-size: 14px; font-weight: 520; color: var(--ink); }
+.versus td { display: grid; grid-template-columns: 136px minmax(0, 1fr); align-items: center; font-size: 13px; color: var(--muted); position: relative; padding-right: 56px; }
+.versus td + td { margin-top: 6px; }
+.versus td i { height: 14px; border-radius: 0 4px 4px 0; background: var(--faint); opacity: .55; }
+.versus td.ours i { background: var(--ink); opacity: 1; }
+.versus td b { position: absolute; right: 0; font-size: 15px; font-weight: 520; color: var(--muted); font-variant-numeric: tabular-nums; }
+.versus td.ours span, .versus td.ours b { color: var(--ink); font-weight: 560; }
+.ask { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 24px; font-size: 15px; line-height: 1.55; }
+.ask p { max-width: 46ch; color: var(--text); }
+.ask .me { align-self: flex-end; padding: 10px 16px; border-radius: 18px; background: var(--sunken); color: var(--ink); }
+.ask .pill { padding: 8px 18px; border-radius: 999px; background: var(--ink); color: var(--on-ink); font-size: 14px; font-weight: 520; }
 .why h3 a { color: inherit; text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
 .f-name { font-size: 13px; color: var(--muted); }
 .band-sec + #pricing .pricing { margin-top: 0; border-top: 0; }
@@ -299,151 +346,78 @@ section { scroll-margin-top: 72px; }
 .theme button[aria-pressed="true"] { background: var(--sunken); color: var(--ink); }
 .theme .i { width: 14px; height: 14px; }
 
-/* hero mock: a picture of the manager floor, sample data only */
-.mock { width: 1280px; height: 780px; overflow: hidden; display: grid; grid-template-columns: 56px minmax(0, 1fr); background: var(--canvas); color: var(--text); font-size: 14px; text-align: left; }
-.mock .rail { border-right: 1px solid var(--line); padding: 12px 8px; display: flex; flex-direction: column; gap: 2px; }
-.mock .rail .home { height: 40px; display: flex; align-items: center; padding-left: 11px; margin-bottom: 10px; font-weight: 640; font-stretch: 112%; letter-spacing: .07em; color: var(--ink); font-size: 15px; }
-.mock .rail .home span { color: var(--brand); }
-.mock .rail i { display: flex; align-items: center; height: 34px; padding: 0 11px; border-radius: 8px; color: var(--muted); }
-.mock .rail i .i { width: 18px; height: 18px; }
-.mock .rail i.on { background: var(--surface); color: var(--ink); box-shadow: 0 0 0 1px var(--line); }
-.mock .main { display: flex; flex-direction: column; min-width: 0; }
-.mock .top { height: 52px; display: flex; align-items: center; gap: 14px; padding: 0 24px; border-bottom: 1px solid var(--line); }
-.mock .crumbs { display: flex; align-items: center; gap: 6px; color: var(--muted); }
-.mock .crumbs b { color: var(--ink); font-weight: 520; }
-.mock .crumbs .i { width: 14px; height: 14px; color: var(--faint); }
-.mock .sel { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); font-size: 13px; font-weight: 520; color: var(--ink); }
-.mock .sel .i { width: 14px; height: 14px; color: var(--muted); }
-.mock .top-r { margin-left: auto; display: flex; align-items: center; gap: 10px; }
-.mock .sample { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 999px; border: 1px dashed var(--line-strong); color: var(--muted); font-size: 12px; }
-.mock .search { display: inline-flex; align-items: center; gap: 8px; height: 30px; width: 220px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 13px; }
-.mock .av-me { width: 28px; height: 28px; border-radius: 50%; background: var(--sunken); border: 1px solid var(--line); display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 560; color: var(--ink); }
-.mock .page { padding: 24px; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
-.mock .head { display: flex; align-items: flex-end; justify-content: space-between; }
-.mock .title { font-size: 20px; font-weight: 560; letter-spacing: -.015em; color: var(--ink); }
-.mock .status { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
-.mock .asof { font-size: 13px; color: var(--muted); }
-.mock .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--rim); min-width: 0; }
-.mock .tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-bottom: 1px solid var(--line); }
-.mock .tab { padding: 14px 18px 13px; display: flex; flex-direction: column; gap: 2px; position: relative; color: var(--muted); }
-.mock .tab + .tab { border-left: 1px solid var(--line); }
-.mock .tab.on::after { content: ''; position: absolute; left: 18px; right: 18px; bottom: -1px; height: 2px; background: var(--ink); border-radius: 2px; }
-.mock .tab small { font-size: 13px; }
-.mock .tab b { font-size: 22px; font-weight: 500; letter-spacing: -.02em; color: var(--ink); line-height: 1.25; font-variant-numeric: tabular-nums; }
-.mock .tab em { font-style: normal; font-size: 12px; }
-.mock .chart { height: 196px; margin: 8px 6px 6px; }
-.mock .grid { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 16px; align-items: start; }
-.mock .ph { display: flex; align-items: baseline; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid var(--line); }
-.mock .ph b { font-size: 14px; font-weight: 560; color: var(--ink); }
-.mock .ph span { font-size: 13px; color: var(--muted); }
-.mock table { width: 100%; border-collapse: collapse; }
-.mock th { text-align: left; font-weight: 500; font-size: 12px; color: var(--muted); padding: 9px 18px; border-bottom: 1px solid var(--line); }
-.mock td { padding: 0 18px; height: 46px; border-bottom: 1px solid var(--line); white-space: nowrap; transition: background 600ms var(--ease); }
-.mock tr:last-child td { border-bottom: 0; }
-.mock tr.changed td { background: var(--sunken); }
-.mock .r { text-align: right; }
-.mock .who { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 500; }
-.mock .av { width: 24px; height: 24px; border-radius: 50%; background: var(--sunken); border: 1px solid var(--line); display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 560; color: var(--muted); }
-.mock .tcell { display: inline-flex; flex-direction: column; align-items: flex-end; line-height: 1.2; min-width: 52px; }
-.mock .tcell small { font-size: 11px; color: var(--bad); }
-.mock tr[data-alert="true"] .tcell span { color: var(--bad); font-weight: 520; }
-.mock .feed { list-style: none; margin: 0; padding: 6px 0; }
-.mock .feed li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 10px; padding: 10px 18px; font-size: 13px; transition: background 900ms var(--ease); }
-.mock .feed li.new { background: var(--sunken); }
-.mock .feed .i { width: 16px; height: 16px; color: var(--muted); margin-top: 1px; }
-.mock .feed time { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }
+/* hero picture: today's manager dashboard, sample data only */
+.mock { --acc: #0B63E5; width: 1280px; height: 780px; overflow: hidden; display: grid; grid-template-columns: 256px minmax(0, 1fr); background: #F5F5F5; color: var(--text); font-size: 15px; text-align: left; }
+:root[data-theme="dark"] .mock { --acc: #6D4AFF; background: #050607; }
+.mock svg.i { width: 17px; height: 17px; }
+.mock .side { display: flex; flex-direction: column; gap: 2px; padding: 14px 8px; border-right: 1px solid var(--line); }
+.mock .logo { padding: 2px 9px 0; font-weight: 640; font-stretch: 112%; letter-spacing: .07em; font-size: 18px; color: var(--ink); }
+.mock .logo span { color: var(--brand); }
+.mock .quick { display: flex; align-items: center; gap: 8px; margin: 28px 0 8px; padding: 0 8px; height: 32px; font-size: 13px; color: var(--muted); }
+.mock kbd { margin-left: auto; padding: 2px 7px; border: 1px solid var(--line); border-radius: 5px; background: var(--sunken); font: 500 11px var(--font); }
+.mock .side > i { position: relative; display: flex; align-items: center; gap: 9px; height: 40px; padding: 0 8px; border-radius: 8px; font-style: normal; color: var(--muted); }
+.mock .side > i.on { background: rgba(125, 125, 135, .14); color: var(--ink); font-weight: 520; }
+.mock .side > i.on svg { color: var(--acc); }
+.mock .side > i.on::before { content: ''; position: absolute; left: 0; top: 6px; bottom: 6px; width: 2px; border-radius: 2px; background: var(--acc); }
+.mock .side > i.end { margin-top: auto; }
+.mock hr { width: calc(100% - 16px); margin: 12px 8px; border: 0; border-top: 1px solid var(--line); }
+.mock .main { min-width: 0; padding: 0 24px; }
+.mock .top { display: flex; align-items: center; gap: 9px; height: 64px; color: var(--muted); }
+.mock .top b { color: var(--ink); font-weight: 520; }
+.mock .top-r { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+.mock .sample { padding: 2px 9px; border: 1px dashed var(--line-strong); border-radius: 999px; font-size: 12px; }
+.mock .me { display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 50%; background: var(--sunken); font-size: 14px; }
+.mock .go { display: inline-flex; align-items: center; gap: 9px; height: 32px; padding: 0 14px; border-radius: 8px; background: var(--acc); color: #fff; font-size: 14px; font-weight: 560; }
+.mock .who { display: flex; align-items: center; gap: 12px; margin: 18px 0 20px; }
+.mock .who > span { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 8px; background: var(--sunken); font-size: 13px; font-weight: 520; }
+.mock .who strong { display: block; font-size: 32px; line-height: 1.1; font-weight: 600; letter-spacing: -.025em; color: var(--ink); }
+.mock .who p { display: flex; align-items: center; gap: 8px; margin-top: 2px; font-size: 14px; }
+.mock .cards { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; }
+.mock .stack { display: grid; gap: 16px; }
+.mock .card { padding: 22px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+.mock h4 { margin-bottom: 16px; font-size: 15px; font-weight: 560; }
+.mock small { display: block; font-size: 13px; color: var(--muted); }
+.mock .card b { display: block; font-size: 30px; line-height: 1.25; font-weight: 420; letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.mock .card b.xl { font-size: 38px; }
+.mock .area { height: 172px; margin: 10px 0 20px; }
+.mock .area svg, .mock [data-spark] svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.mock .tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px 14px; }
+.mock [data-spark] { display: block; height: 22px; margin-top: 6px; }
+.mock .appts ul { list-style: none; margin: 12px 0 16px; padding: 0; }
+.mock .appts li { display: flex; align-items: center; height: 21px; font-size: 13px; color: var(--muted); }
+.mock .appts li span { width: 42px; }
+.mock .appts li em { height: 9px; border-radius: 2px; background: rgba(125, 125, 135, .28); }
+.mock .appts li b { margin-left: auto; font-size: 13px; }
+.mock .appts li.now { color: var(--ink); font-weight: 560; }
+.mock .appts li.now em { background: var(--acc); }
+.mock .two { display: grid; grid-template-columns: 1fr 1fr; }
+.mock .two b { font-size: 24px; }
+.mock .act ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 13px; }
+.mock .act li { position: relative; padding-left: 18px; font-size: 14px; line-height: 1.4; color: var(--ink); }
+.mock .act li::before { content: ''; position: absolute; left: 0; top: 7px; width: 6px; height: 6px; border-radius: 50%; background: var(--acc); }
+.mock time { display: block; font-size: 12px; color: var(--muted); }
 
-/* charts */
-.c-grid { stroke: var(--line); stroke-width: 1; }
-.c-future { fill: var(--sunken); opacity: .55; }
-.c-lab { fill: var(--muted); font-size: 11px; font-family: var(--font); }
-.c-line { fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linejoin: round; }
-.c-area { fill: var(--ink); opacity: .055; }
-.c-ref { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 4; }
-.c-now { stroke: var(--line-strong); stroke-width: 1; }
-.c-dot { fill: var(--ink); stroke: var(--surface); stroke-width: 2; }
-.c-mark { fill: var(--surface); stroke: var(--ink); stroke-width: 1.5; }
-
-/* ---------- founding sale: a bar that drops in under the top of the page, the Pricing cards, the prompt ---------- */
-:root { --sale: #E4002B; --on-sale: #FFFFFF; }
-html { scroll-padding-top: 44px; }
-.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-/* the bar is 12px taller than it shows, so its drop can overshoot without opening a gap above it */
-.salebar { display: flex; align-items: center; justify-content: center; gap: 14px; width: 100%; height: 56px; padding: 12px var(--gut) 0; margin-top: -12px; border: 0; background: var(--sale); color: var(--on-sale); font-size: 14px; font-weight: 480; text-align: center; transition: margin-top .85s cubic-bezier(.34, 1.55, .64, 1) !important; }
-.nav { display: flow-root; }
-.js .salebar { margin-top: -56px; }
-.js.sale-down .salebar { margin-top: -12px; }
-.salebar b { padding: 2px 9px; border-radius: 5px; background: var(--on-sale); color: var(--sale); font-size: 12px; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; }
-.salebar u { font-weight: 560; white-space: nowrap; }
-.salebar .short { display: none; }
-.salebar:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
+/* ---------- pricing cards ---------- */
 .trust { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--line); }
 .trust li { padding: 14px 16px 14px 0; font-size: 14px; line-height: 1.4; color: var(--muted); }
 .trust b { display: block; color: var(--ink); font-weight: 520; }
 .pricing { margin-top: 112px; border-top: 1px solid var(--line); padding-top: 88px; }
 .pricing > h2 { font-size: clamp(30px, 3.4vw, 44px); letter-spacing: -.03em; line-height: 1.08; font-weight: 480; margin-bottom: 14px; }
 .pricing > p { font-size: 17px; color: var(--muted); max-width: 52ch; }
-.salestrip { display: flex; align-items: center; gap: 22px; width: 100%; margin-top: 32px; padding: 18px 24px; border: 0; border-radius: 12px; background: var(--sale); color: var(--on-sale); text-align: left; }
-.salestrip .eyebrow { font-size: 12px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; }
-.salestrip .big { font-size: 21px; font-weight: 560; letter-spacing: -.02em; line-height: 1.15; }
-.salestrip .pts { font-size: 15px; opacity: .95; }
-.salestrip .go { margin-left: auto; display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 8px; background: var(--on-sale); color: var(--sale); font-size: 14px; font-weight: 560; white-space: nowrap; }
-.salestrip:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
-.plan { position: relative; display: flex; flex-direction: column; gap: 6px; min-height: 250px; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--rim); }
-.plan h3 { display: flex; align-items: center; gap: 10px; min-height: 24px; font-size: 16px; font-weight: 520; }
-.saletag { padding: 2px 8px; border: 0; border-radius: 5px; background: var(--sale); color: var(--on-sale); font-size: 12px; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; }
-.plan .amt { display: flex; align-items: baseline; gap: 8px; margin: 8px 0 0; min-height: 56px; color: var(--ink); }
-.plan .amt small { font-size: 15px; color: var(--muted); }
-.plan .num, .plan .ent { display: inline-block; font-size: 52px; font-weight: 560; letter-spacing: -.035em; line-height: 1; white-space: nowrap; }
-/* at rest: the sale price is the large number and the regular price sits slashed in the card's corner */
-.plan .reg { position: absolute; right: 24px; bottom: 26px; font-size: .36em; color: var(--muted); }
-.plan .reg::after { content: ""; position: absolute; left: -9%; right: -9%; top: 50%; height: .19em; margin-top: -.095em; border-radius: 2px; background: linear-gradient(var(--sale), var(--sale)) no-repeat left center; background-size: 100% 100%; transform: rotate(-16deg); }
-.plan .new .c { font-size: .5em; letter-spacing: -.02em; vertical-align: .72em; }
-.plan .was, .plan .note { margin: 0; color: var(--muted); }
-.plan .was { font-size: 15px; }
-.plan .note { margin-bottom: 20px; font-size: 13px; }
-.plan .btn { align-self: flex-start; margin-top: auto; }
-/* the price animation (assets/sale.js adds .anim to each card): regular price first, a slash, it drops to the corner, the sale price takes its place.
-   These few short moves are kept under "reduce motion" on purpose: the order regular then sale is the point of the section. */
-.plan.anim .num { position: relative; width: var(--w, auto); transition: width .5s cubic-bezier(.2, .8, .2, 1) !important; }
-.plan.anim .reg { left: 0; top: 0; right: auto; bottom: auto; font-size: 1em; color: var(--ink); transform-origin: left top; transition: transform .65s cubic-bezier(.2, .8, .2, 1), color .4s !important; }
-.plan.anim .reg::after { background-size: 0% 100%; transition: background-size .2s cubic-bezier(.7, 0, .2, 1) !important; }
-.plan.anim .new { opacity: 0; transform: translateY(10px); transition: opacity .45s .2s, transform .45s .2s !important; }
-.plan.anim .saletag { opacity: 0; transform: scale(.7); transition: opacity .3s .25s, transform .3s .25s !important; }
-.plan.anim .was { opacity: 0; transition: opacity .4s .35s !important; }
-@keyframes price-hit { 30% { translate: 5px 0; } 60% { translate: -3px 0; } }
-.plan.anim[data-stage="1"] .reg { animation: price-hit .28s ease-out .12s !important; }
-.plan.anim[data-stage="1"] .reg::after, .plan.anim[data-stage="2"] .reg::after { background-size: 100% 100%; }
-.plan.anim[data-stage="2"] .reg { transform: translate(var(--dx, 0), var(--dy, 0)) scale(.36); color: var(--muted); }
-.plan.anim[data-stage="2"] .new, .plan.anim[data-stage="2"] .saletag, .plan.anim[data-stage="2"] .was { opacity: 1; transform: none; }
-/* Monthly / Annual switch (during the founding sale Annual is "Save 25%"): shown only with script; with no script the cards stay on monthly */
-.billing { display: none; gap: 2px; margin-top: 24px; padding: 3px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
-.js .billing { display: inline-flex; }
-.billing button { display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 14px; border: 0; border-radius: 7px; background: none; color: var(--muted); font-size: 14px; font-weight: 520; transition: background 140ms var(--ease), color 140ms var(--ease); }
-.billing button:hover { color: var(--ink); }
-.billing button[aria-pressed="true"] { background: var(--sunken); color: var(--ink); }
-.billing button span { padding: 2px 7px; border-radius: 5px; background: var(--sale); color: var(--on-sale); font-size: 11px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; }
-.billing button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
-.billing + .plans { margin-top: 12px; }
-[data-billing="month"] [data-bill="year"], [data-billing="year"] [data-bill="month"] { display: none !important; }
-.fine [data-bill="year"] { display: none; }
-.pricing:has([data-billing="year"]) .fine [data-bill="year"] { display: inline; }
+.ways { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; margin-top: 40px; scroll-margin-top: 72px; }
+.pricing { padding-bottom: 96px; }
+.ways > div { scroll-margin-top: 96px; }
+.ways .who { margin: 0 0 12px; font-size: 15px; font-weight: 520; color: var(--ink); }
+.big-team { display: flex; flex-direction: column; gap: 16px; padding: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--rim), var(--shadow); }
+.big-team h3 { font-size: 22px; letter-spacing: -.02em; line-height: 1.2; }
+.big-team p { margin-top: -8px; font-size: 15px; color: var(--muted); }
+.big-team .btn { width: 100%; margin-top: 4px; }
 .pricing > .fine { margin: 20px 0 0; max-width: none; font-size: 13px; color: var(--muted); }
 .pricing + .price { margin-top: 72px; }
 .also { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px 48px; padding-block: 72px; border-top: 1px solid var(--line); }
 .also h2 { font-size: clamp(24px, 2.6vw, 32px); letter-spacing: -.02em; line-height: 1.15; font-weight: 480; }
 .also p { margin: 0; font-size: 17px; color: var(--muted); max-width: 46ch; }
 .also .btn { grid-column: 2; justify-self: start; }
-.saleprompt { width: min(520px, calc(100vw - 32px)); padding: 28px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); color: var(--text); box-shadow: var(--shadow-lg); }
-.saleprompt::backdrop { background: rgba(8, 9, 10, .55); }
-.saleprompt .eyebrow { margin: 0 0 8px; color: var(--brand); font-size: 12px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; }
-.saleprompt h2 { font-size: 28px; letter-spacing: -.02em; line-height: 1.1; }
-.saleprompt p { margin: 10px 0 0; color: var(--muted); }
-.saleprompt .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
-.btn-sale { background: var(--sale); color: var(--on-sale); }
-.btn-sale:hover { background: color-mix(in srgb, var(--sale) 88%, #000); }
-.saleprompt .x { margin-top: 16px; padding: 0; border: 0; background: none; color: var(--muted); font-size: 14px; text-decoration: underline; }
 @media (max-width: 900px) {
   .nav nav { display: none; }
   .hero { padding-top: 56px; }
@@ -463,17 +437,18 @@ html { scroll-padding-top: 44px; }
   .price { margin-top: 96px; padding-block: 72px; }
   .trust { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .trust li:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
-  .plans { grid-template-columns: minmax(0, 1fr); }
-  .plan { min-height: 0; }
-  .plan .btn { margin-top: 0; }
-  .salestrip { flex-wrap: wrap; gap: 10px 22px; }
-  .salestrip .go { margin-left: 0; }
+  .ways { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .why.three { grid-template-columns: minmax(0, 1fr); }
+  .show + .show, .show + .feature { margin-top: 88px; }
+  .graphic { height: 540px; }
+  .graphic .big b { font-size: 76px; }
+  .graphic .big { font-size: 16px; top: 34px; max-width: calc(100% - 130px); }
+  .graphic small { top: auto; bottom: 20px; right: 24px; }
+  .graphic .legend { gap: 12px; }
   .also { grid-template-columns: minmax(0, 1fr); }
   .also .btn { grid-column: 1; }
   .pricing { margin-top: 80px; padding-top: 64px; }
   .pricing + .price { margin-top: 48px; }
-  .salebar .long { display: none; }
-  .salebar .short { display: inline; }
 }
 @media (max-width: 560px) {
   .nav .wrap { gap: 16px; }
@@ -487,9 +462,11 @@ html { scroll-padding-top: 44px; }
   .brief dl { grid-template-columns: 96px minmax(0, 1fr); }
   .ids th, .ids td { padding-inline: 12px; }
   .optin { padding: 20px; }
-  .salebar { gap: 10px; font-size: 13px; }
-  .salebar u { display: none; }
-  .plan .num, .plan .ent { font-size: 44px; }
+  .big-team { padding: 20px; }
+  .heard li { grid-template-columns: 72px minmax(0, 1fr); gap: 6px 14px; padding: 14px 16px; }
+  .heard .wave { width: 72px; grid-row: span 2; }
+  .versus tr { padding-inline: 16px; }
+  .versus td { grid-template-columns: 130px minmax(0, 1fr); padding-right: 50px; }
   .optin .row { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -518,7 +495,6 @@ html { scroll-padding-top: 44px; }
 </svg>
 
 <header class="nav" data-nav>
-  <button type="button" class="salebar" data-sale><b>Sale</b><span class="long">Founding sale: first week of dialing free, setup waived, half price for 1 month. Ends December 31.</span><span class="short">Founding sale: first week of dialing free.</span><u>Reserve your server</u></button>
   <div class="wrap">
     <a href="#top" class="wordmark" aria-label="Hershel Sigma AI, back to top"><b>H<span>Σ</span>RSHEL</b></a>
     <nav aria-label="Main"><a href="#platform">Platform</a><a href="#pricing">Pricing</a></nav>
@@ -532,119 +508,119 @@ html { scroll-padding-top: 44px; }
       <h1 id="hero-title">The AI contact center and outbound sales platform.</h1>
       <div class="lede-col">
         <p class="lede">Your team makes the calls. AI runs the predictive dialer, looks after your caller IDs and briefs your closers. <b>Fully managed, on your own server.</b></p>
-        <p class="fit">Built for sales teams of 5 to 50+ seats.</p>
+        <p class="fit">Built for small to mid-sized sales teams.</p>
         <div class="cta"><a href="#contact" class="btn btn-ink btn-lg">Book a demo</a><a href="#platform" class="btn btn-line btn-lg">See the platform</a></div>
       </div>
     </div>
     <div class="frame"><div class="frame-screen" data-screen><div class="frame-scale" data-scale>
       <div class="mock" aria-hidden="true" inert>
-        <div class="rail">
-          <div class="home">H<span>Σ</span></div>
-          <i class="on"><svg class="i"><use href="#i-floor"></use></svg></i>
-          <i><svg class="i"><use href="#i-flag"></use></svg></i>
-          <i><svg class="i"><use href="#i-list"></use></svg></i>
-          <i><svg class="i"><use href="#i-shield"></use></svg></i>
-          <i><svg class="i"><use href="#i-doc"></use></svg></i>
-        </div>
+        <div class="side"><div class="logo">H<span>Σ</span>RSHEL</div><div class="quick"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="M20 20l-4.2-4.2"></path></svg>Quick search...<kbd>Ctrl K</kbd></div><i><svg class="i" viewBox="0 0 24 24"><path d="M5 7l5 5-5 5M12 18h7"></path></svg>Command</i><i class="on"><svg class="i" viewBox="0 0 24 24"><path d="M4 4h6v8H4zM14 4h6v5h-6zM14 12h6v8h-6zM4 15h6v5H4z"></path></svg>Dashboard</i><i><svg class="i" viewBox="0 0 24 24"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h9M17 18h3M15 4v4M9 10v4M15 16v4"></path></svg>Campaigns</i><i><svg class="i" viewBox="0 0 24 24"><path d="M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M12 6h8M12 12h8M12 18h8"></path></svg>Lists</i><i><svg class="i" viewBox="0 0 24 24"><path d="M4 4v16h16M9 16v-4M13 16V8M17 16v-6"></path></svg>Reports</i><i><svg class="i" viewBox="0 0 24 24"><path d="M3 11v2M7 8v8M11 5v14M15 8v8M19 10v4"></path></svg>Recordings</i><i><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"></path></svg>Calendar</i><i><svg class="i" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM9 17c0-2 6-2 6 0M12 9.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6"></path></svg>Contacts</i><i><svg class="i" viewBox="0 0 24 24"><path d="M5 4v13M12 4v7M19 4v15"></path></svg>Opportunities</i><hr /><i><svg class="i" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"></path></svg>AI Manager</i><i><svg class="i" viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.6-3 8-7 9.5-4-1.5-7-4.9-7-9.5V6z"></path></svg>The Shield</i><i class="end"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"></path></svg>Settings</i></div>
         <div class="main">
-          <div class="top">
-            <div class="crumbs"><span>Sample Co.</span><svg class="i"><use href="#i-chev-r"></use></svg><b>Floor</b></div>
-            <span class="sel">INSURANCE-FL<svg class="i"><use href="#i-chev-d"></use></svg></span>
-            <div class="top-r"><span class="sample">Sample data</span><span class="search"><svg class="i"><use href="#i-search"></use></svg>Search</span><span class="av-me">SC</span></div>
-          </div>
-          <div class="page">
-            <div class="head">
-              <div><div class="title">Floor</div><div class="status"><i class="dot warn" data-status-dot></i><span data-status>Dialing on pace. Dana has been paused 12 minutes.</span></div></div>
-              <span class="asof" data-clock>Live · 2:41 PM CT</span>
+          <div class="top"><span>Sample Co.</span><span>/</span><b>Dashboard</b><div class="top-r"><span class="sample">Sample data</span><svg class="i" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 21h4"></path></svg><span class="me">S</span><span class="go"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"></path></svg>Start dialing</span></div></div>
+          <div class="who"><span>SC</span><div><strong>Sample Co.</strong><p><i class="dot"></i>Everything is running</p></div></div>
+          <div class="cards">
+            <div class="card today"><h4>Dialer today</h4><small>Drop rate</small><b class="xl" data-v="drop">2.1%</b><div class="area" data-area></div>
+              <div class="tiles"><div><small>Calls dialed</small><b data-v="dialed">4,286</b></div><div><small>Calls answered</small><b data-v="answered">1,012</b><span data-spark="answered"></span></div><div><small>Calls dropped</small><b data-v="dropped">21</b></div><div><small>Agent wait</small><b data-v="wait">24s</b><span data-spark="wait"></span></div><div><small>Contact ratio</small><b data-v="ratio">41%</b></div><div><small>Answer rate</small><b data-v="rate">23.6%</b><span data-spark="rate"></span></div><div><small>Appointments set</small><b data-v="sets">11</b></div></div>
             </div>
-            <div class="panel">
-              <div class="tabs">
-                <div class="tab on"><small>Drop rate</small><b data-v="drop">2.1%</b><em>of answered</em></div>
-                <div class="tab"><small>Agent wait</small><b data-v="wait">27s</b><em>average</em></div>
-                <div class="tab"><small>Dial level</small><b data-v="level">2.4</b><em>raised at 2:39 PM</em></div>
-                <div class="tab"><small>Appointments</small><b data-v="sets">11</b><em>31 contacts an hour</em></div>
-              </div>
-              <div class="chart" data-chart="drop"></div>
-            </div>
-            <div class="grid">
-              <div class="panel">
-                <div class="ph"><b>Reps</b><span>6 on shift</span></div>
-                <table>
-                  <thead><tr><th>Rep</th><th>Status</th><th class="r">Time</th><th class="r">Calls</th><th class="r">Contacts</th><th class="r">Sets</th><th>Last outcome</th></tr></thead>
-                  <tbody>
-                    <tr data-rep="dana" data-alert="true"><td><span class="who"><span class="av">D</span>Dana</span></td><td><span class="st"><i class="dot bad" data-f="dot"></i><span data-f="state">Paused</span></span></td><td class="r"><span class="tcell"><span data-f="t">12:30</span><small data-f="flag">long pause</small></span></td><td class="r" data-f="calls">41</td><td class="r" data-f="contacts">8</td><td class="r" data-f="sets">0</td><td data-f="last">Not interested</td></tr>
-                    <tr data-rep="alex"><td><span class="who"><span class="av">A</span>Alex</span></td><td><span class="st"><i class="dot" data-f="dot"></i><span data-f="state">On call</span></span></td><td class="r"><span class="tcell"><span data-f="t">3:12</span><small data-f="flag"></small></span></td><td class="r" data-f="calls">142</td><td class="r" data-f="contacts">31</td><td class="r" data-f="sets">3</td><td data-f="last">Appointment set</td></tr>
-                    <tr data-rep="maya"><td><span class="who"><span class="av">M</span>Maya</span></td><td><span class="st"><i class="dot idle" data-f="dot"></i><span data-f="state">Waiting</span></span></td><td class="r"><span class="tcell"><span data-f="t">0:31</span><small data-f="flag"></small></span></td><td class="r" data-f="calls">128</td><td class="r" data-f="contacts">29</td><td class="r" data-f="sets">3</td><td data-f="last">Callback</td></tr>
-                    <tr data-rep="chris"><td><span class="who"><span class="av">C</span>Chris</span></td><td><span class="st"><i class="dot idle" data-f="dot"></i><span data-f="state">Waiting</span></span></td><td class="r"><span class="tcell"><span data-f="t">0:14</span><small data-f="flag"></small></span></td><td class="r" data-f="calls">119</td><td class="r" data-f="contacts">24</td><td class="r" data-f="sets">2</td><td data-f="last">No answer</td></tr>
-                    <tr data-rep="sam"><td><span class="who"><span class="av">S</span>Sam</span></td><td><span class="st"><i class="dot idle" data-f="dot"></i><span data-f="state">Wrapping up</span></span></td><td class="r"><span class="tcell"><span data-f="t">0:41</span><small data-f="flag"></small></span></td><td class="r" data-f="calls">97</td><td class="r" data-f="contacts">22</td><td class="r" data-f="sets">2</td><td data-f="last">Appointment set</td></tr>
-                    <tr data-rep="jordan"><td><span class="who"><span class="av">J</span>Jordan</span></td><td><span class="st"><i class="dot" data-f="dot"></i><span data-f="state">On call</span></span></td><td class="r"><span class="tcell"><span data-f="t">1:05</span><small data-f="flag"></small></span></td><td class="r" data-f="calls">76</td><td class="r" data-f="contacts">15</td><td class="r" data-f="sets">1</td><td data-f="last">Not interested</td></tr>
-                  </tbody>
-                </table>
-              </div>
-              <div class="panel">
-                <div class="ph"><b>Hershel activity</b><span>Today</span></div>
-                <ol class="feed" data-feed>
-                  <li><svg class="i"><use href="#i-gauge"></use></svg><div>Raised dial level to 2.4. Reps were waiting.<time>2:39 PM</time></div></li>
-                  <li><svg class="i"><use href="#i-gauge"></use></svg><div>Held pace.<time>2:21 PM</time></div></li>
-                  <li><svg class="i"><use href="#i-gauge"></use></svg><div>Lowered dial level to 2.2. Drops climbing.<time>2:02 PM</time></div></li>
-                  <li><svg class="i"><use href="#i-shield"></use></svg><div>Rested 3 caller IDs flagged as spam and swapped in clean ones.<time>1:58 PM</time></div></li>
-                  <li><svg class="i"><use href="#i-doc"></use></svg><div>Sent the closer brief for Sam's 1:40 PM appointment.<time>1:47 PM</time></div></li>
-                </ol>
-              </div>
+            <div class="stack">
+              <div class="card appts"><h4>Appointments</h4><small>Today</small><b class="xl" data-v="sets">11</b><ul><li><span>Mon</span><em style="width: 126px"></em><b>14</b></li><li><span>Tue</span><em style="width: 171px"></em><b>19</b></li><li><span>Wed</span><em style="width: 144px"></em><b>16</b></li><li class="now"><span>Thu</span><em style="width: 99px"></em><b data-v="sets">11</b></li><li><span>Fri</span><em style="width: 4px"></em></li><li><span>Sat</span><em style="width: 4px"></em></li><li><span>Sun</span><em style="width: 4px"></em></li></ul><div class="two"><div><small>This week</small><b data-v="week">60</b></div><div><small>This month</small><b data-v="month">247</b></div></div></div>
+              <div class="card act"><h4>Activity</h4><ol data-feed><li>Raised the dial level to 2.6. Reps were waiting.<time>2:39 PM</time></li><li>Started the next pass on Spring leads.<time>2:21 PM</time></li><li>Took one blocked number out of use.<time>1:58 PM</time></li></ol></div>
             </div>
           </div>
         </div>
       </div>
     </div></div></div>
-    <p class="caption">A manager's floor view, shown with sample data.</p>
+    <p class="caption">The manager's dashboard, shown with sample data.</p>
   </section>
 
-  <section class="band-sec" id="platform" aria-labelledby="platform-title">
+  <section class="band-sec" id="platform" aria-label="Platform">
     <div class="wrap">
-      <div class="sec-head one"><h2 id="platform-title">Your reps talk. Hershel Sigma runs the rest.</h2></div>
+      <article class="show" id="ai-manager">
+        <div class="sec-head"><h2>AI Manager</h2><p>The dialer manages itself, all day.</p></div>
+        <div class="graphic" data-graphic="manager" role="img" aria-label="Sample picture of the AI Manager running a day">
+          <canvas aria-hidden="true"></canvas><i></i><i></i><i></i><i></i>
+          <p class="big"><b data-count>17</b><span>appointments<br />so far today</span></p>
+          <p class="legend"><span><em style="background: #4C8DFF"></em>On a call</span><span><em></em>Waiting</span><span><em style="background: #F2B545"></em>Paused</span></p>
+          <small>Sample data</small>
+        </div>
+        <div class="why three">
+          <div><h3>Sets the pace</h3><p>Speeds up when reps are waiting and slows down when calls start to drop.</p></div>
+          <div><h3>Keeps leads coming</h3><p>Starts a list over when it runs out, so reps keep getting calls.</p></div>
+          <div><h3>Watches the carrier</h3><p>If calls start getting refused, it stops speeding up until that clears.</p></div>
+        </div>
+      </article>
 
-      <article class="feature">
+      <article class="show" id="the-shield">
+        <div class="sec-head"><h2>The Shield</h2><p>It looks after the numbers you call from.</p></div>
+        <div class="graphic" data-graphic="shield" role="img" aria-label="Sample picture of the Shield watching phone numbers">
+          <canvas aria-hidden="true"></canvas><i></i><i></i><i></i><i></i>
+          <p class="big"><b>184</b><span>numbers<br />protected</span></p>
+          <small>Sample data</small>
+        </div>
+        <div class="why three">
+          <div><h3>Pulls bad numbers</h3><p>A number labeled as spam or blocked by a carrier comes out of use.</p></div>
+          <div><h3>Calls from a local number</h3><p>Matches your caller ID to the lead's area code.</p></div>
+          <div><h3>Skips dead numbers</h3><p>Numbers that can't be reached come off your lists.</p></div>
+        </div>
+      </article>
+
+      <article class="feature" id="voicemail">
         <div class="f-copy">
-          <small class="f-name">Agentic Manager</small>
-          <h3>The dialer paces itself</h3>
-          <p>AI adjusts the dial level all day to keep rep waits short and dropped calls low.</p>
+          <small class="f-name">In-house AMD (voicemail detection)</small>
+          <h3>Up to 97.4% of voicemails caught</h3>
+          <p>Hershel Sigma built its own sound model to tell a person from a recording, so more of the calls reps take are people.</p>
+          <p class="src">Measured across more than 1.1 million live client calls.</p>
         </div>
         <div class="shot" aria-hidden="true">
-          <div class="shot-h"><b>Dial level today</b><span>ROOFING-TX · sample</span></div>
-          <div class="chart" data-chart="level" data-marks="true"></div>
-          <ol class="decisions">
-            <li><time>2:39 PM</time><span>Raised dial level 2.2 → 2.4. Reps were waiting.</span></li>
-            <li><time>2:02 PM</time><span>Lowered dial level 2.6 → 2.2. Drops climbing.</span></li>
-            <li><time>1:10 PM</time><span>Raised dial level 2.2 → 2.6. Reps were waiting.</span></li>
-          </ol>
+          <div class="shot-h"><b>Answered calls</b><span>Sample data</span></div>
+          <ul class="heard">
+            <li><svg class="wave" viewBox="0 0 120 28" aria-hidden="true"><rect x="0" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="6" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="12" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="18" y="7.0" width="3" height="14" rx="1.5"></rect><rect x="24" y="3.0" width="3" height="22" rx="1.5"></rect><rect x="30" y="9.0" width="3" height="10" rx="1.5"></rect><rect x="36" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="42" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="48" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="54" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="60" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="66" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="72" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="78" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="84" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="90" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="96" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="102" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="108" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="114" y="12.5" width="3" height="3" rx="1.5"></rect></svg><span>"Hello?"</span><b><i class="dot"></i>Person, to a rep</b></li>
+            <li><svg class="wave" viewBox="0 0 120 28" aria-hidden="true"><rect x="0" y="9.0" width="3" height="10" rx="1.5"></rect><rect x="6" y="6.0" width="3" height="16" rx="1.5"></rect><rect x="12" y="3.0" width="3" height="22" rx="1.5"></rect><rect x="18" y="5.0" width="3" height="18" rx="1.5"></rect><rect x="24" y="8.0" width="3" height="12" rx="1.5"></rect><rect x="30" y="4.0" width="3" height="20" rx="1.5"></rect><rect x="36" y="2.0" width="3" height="24" rx="1.5"></rect><rect x="42" y="6.0" width="3" height="16" rx="1.5"></rect><rect x="48" y="7.0" width="3" height="14" rx="1.5"></rect><rect x="54" y="3.0" width="3" height="22" rx="1.5"></rect><rect x="60" y="5.0" width="3" height="18" rx="1.5"></rect><rect x="66" y="9.0" width="3" height="10" rx="1.5"></rect><rect x="72" y="4.0" width="3" height="20" rx="1.5"></rect><rect x="78" y="2.0" width="3" height="24" rx="1.5"></rect><rect x="84" y="5.0" width="3" height="18" rx="1.5"></rect><rect x="90" y="8.0" width="3" height="12" rx="1.5"></rect><rect x="96" y="6.0" width="3" height="16" rx="1.5"></rect><rect x="102" y="3.0" width="3" height="22" rx="1.5"></rect><rect x="108" y="7.0" width="3" height="14" rx="1.5"></rect><rect x="114" y="5.0" width="3" height="18" rx="1.5"></rect></svg><span>"Hi, you've reached..."</span><b><i class="dot idle"></i>Voicemail, ended</b></li>
+            <li><svg class="wave" viewBox="0 0 120 28" aria-hidden="true"><rect x="0" y="7.0" width="3" height="14" rx="1.5"></rect><rect x="6" y="4.0" width="3" height="20" rx="1.5"></rect><rect x="12" y="8.0" width="3" height="12" rx="1.5"></rect><rect x="18" y="5.0" width="3" height="18" rx="1.5"></rect><rect x="24" y="3.0" width="3" height="22" rx="1.5"></rect><rect x="30" y="6.0" width="3" height="16" rx="1.5"></rect><rect x="36" y="2.0" width="3" height="24" rx="1.5"></rect><rect x="42" y="7.0" width="3" height="14" rx="1.5"></rect><rect x="48" y="5.0" width="3" height="18" rx="1.5"></rect><rect x="54" y="8.0" width="3" height="12" rx="1.5"></rect><rect x="60" y="3.0" width="3" height="22" rx="1.5"></rect><rect x="66" y="4.0" width="3" height="20" rx="1.5"></rect><rect x="72" y="7.0" width="3" height="14" rx="1.5"></rect><rect x="78" y="2.0" width="3" height="24" rx="1.5"></rect><rect x="84" y="6.0" width="3" height="16" rx="1.5"></rect><rect x="90" y="5.0" width="3" height="18" rx="1.5"></rect><rect x="96" y="8.0" width="3" height="12" rx="1.5"></rect><rect x="102" y="4.0" width="3" height="20" rx="1.5"></rect><rect x="108" y="3.0" width="3" height="22" rx="1.5"></rect><rect x="114" y="6.0" width="3" height="16" rx="1.5"></rect></svg><span>"Please leave a message..."</span><b><i class="dot idle"></i>Voicemail, ended</b></li>
+            <li><svg class="wave" viewBox="0 0 120 28" aria-hidden="true"><rect x="0" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="6" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="12" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="18" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="24" y="5.0" width="3" height="18" rx="1.5"></rect><rect x="30" y="2.0" width="3" height="24" rx="1.5"></rect><rect x="36" y="6.0" width="3" height="16" rx="1.5"></rect><rect x="42" y="11.0" width="3" height="6" rx="1.5"></rect><rect x="48" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="54" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="60" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="66" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="72" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="78" y="8.0" width="3" height="12" rx="1.5"></rect><rect x="84" y="10.0" width="3" height="8" rx="1.5"></rect><rect x="90" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="96" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="102" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="108" y="12.5" width="3" height="3" rx="1.5"></rect><rect x="114" y="12.5" width="3" height="3" rx="1.5"></rect></svg><span>"Hello, who's this?"</span><b><i class="dot"></i>Person, to a rep</b></li>
+          </ul>
         </div>
       </article>
 
       <article class="feature flip">
         <div class="f-copy">
-          <small class="f-name">Compliance Shield</small>
-          <h3>Spam labels get caught early</h3>
-          <p>Every caller ID is checked for spam labels and blocked calls, and the bad ones come out of use.</p>
+          <h3>Less than half the voicemails</h3>
+          <p>Why not 100%? Any tighter and it would hang up on more real people. The goal is people on the phone.</p>
+          <p class="src">Per 100 calls: one floor, eight dialing days, leads split between the two. Caught: 1.1 million live client calls, 50,000 with standard AMD.</p>
         </div>
-        <div class="shot" aria-hidden="true">
-          <div class="shot-h"><b>Caller IDs</b><span>48 of 51 in rotation · sample</span></div>
-          <table class="ids">
-            <thead><tr><th>Number</th><th>Status</th><th class="r">Answer rate</th></tr></thead>
+        <div class="shot">
+          <div class="shot-h"><b>Hershel Sigma against standard AMD</b></div>
+          <table class="versus">
+            <thead><tr><th>Measure</th><th>Hershel Sigma</th><th>Standard AMD</th></tr></thead>
             <tbody>
-              <tr><td>(512) 555-0182</td><td><span class="st"><i class="dot"></i>In rotation</span></td><td class="r">31%</td></tr>
-              <tr><td>(737) 555-0117</td><td><span class="st"><i class="dot"></i>In rotation</span></td><td class="r">29%</td></tr>
-              <tr><td>(512) 555-0164</td><td><span class="st" style="color: var(--warn)"><i class="dot warn"></i>Flagged, resting</span></td><td class="r">9%</td></tr>
-              <tr><td>(737) 555-0149</td><td><span class="st"><i class="dot"></i>Swapped in at 1:58 PM</span></td><td class="r">New</td></tr>
-              <tr><td>(281) 555-0135</td><td><span class="st"><i class="dot"></i>In rotation</span></td><td class="r">27%</td></tr>
+            <tr><th scope="row">Voicemails in every 100 calls a rep takes</th><td class="ours"><span>Hershel Sigma</span><i style="width: 19%"></i><b>19</b></td><td><span>Standard AMD</span><i style="width: 43%"></i><b>43</b></td></tr>
+            <tr><th scope="row">Live people in every 100 calls a rep takes</th><td class="ours"><span>Hershel Sigma</span><i style="width: 53%"></i><b>53</b></td><td><span>Standard AMD</span><i style="width: 34%"></i><b>34</b></td></tr>
+            <tr><th scope="row">Voicemails caught</th><td class="ours"><span>Hershel Sigma</span><i style="width: 97.4%"></i><b>97.4%</b></td><td><span>Standard AMD</span><i style="width: 88.8%"></i><b>88.8%</b></td></tr>
             </tbody>
           </table>
         </div>
       </article>
 
-      <div class="why">
+      <article class="feature">
+        <div class="f-copy">
+          <small class="f-name">Command</small>
+          <h3>Ask why reps are waiting</h3>
+          <p>It checks the pace, the lists, the reps, the phone numbers and the carrier, then tells you the cause and offers the fix.</p>
+        </div>
+        <div class="shot" aria-hidden="true">
+          <div class="shot-h"><b>Command</b><span>Sample data</span></div>
+          <div class="ask">
+            <p class="me">Why are reps waiting?</p>
+            <p>The one list you have on is almost called through. Your March list still has 4,200 leads, and it is turned off.</p>
+            <p>Ready to turn it on, click Approve below.</p>
+            <span class="pill">Approve</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="why three">
         <div><h3>New leads ring right away</h3><p>A free rep can be on the call seconds after a lead comes in.</p></div>
         <div><h3>Closers walk in prepared</h3><p>Each booked call is written up and sent over before the meeting.</p></div>
-        <div><h3>Managers just ask</h3><p>Type a change in plain English, check it and approve it.</p></div>
         <div><h3><a href="/crm">CRM built in</a></h3><p>Or connect yours: GoHighLevel, HubSpot, Salesforce, Pipedrive and others.</p></div>
       </div>
     </div>
@@ -652,96 +628,74 @@ html { scroll-padding-top: 44px; }
 
   <section class="wrap" id="pricing" aria-labelledby="pricing-title">
     <div class="pricing">
-      <h2 id="pricing-title">Simple per seat pricing.</h2>
-      <p>One price per rep login. Fully managed, on your own dedicated cloud server. You get your exact price on a 30 minute demo.</p>
-      <button type="button" class="salestrip" data-sale><span class="eyebrow">Founding sale</span><span class="big">Your first week of dialing is free.</span><span class="pts">Setup waived. Half price for 1 month. Ends Dec 31.</span><span class="go">Reserve your server</span></button>
-      <div class="plans">
-        <article class="plan">
-          <h3>1 to 10 seats <button type="button" class="saletag" data-sale>Sale</button></h3>
-          <p class="amt"><span class="ent">Half off</span><small>your first month</small></p>
-          <p class="was">Founding price, then the regular per seat price.</p>
-          <p class="note">3 seat minimum.</p>
-          <a href="#contact" class="btn btn-ink btn-lg">Book a demo</a>
-        </article>
-        <article class="plan">
-          <h3>11 to 20 seats <button type="button" class="saletag" data-sale>Sale</button></h3>
-          <p class="amt"><span class="ent">Half off</span><small>your first month</small></p>
-          <p class="was">A lower price on each seat past your 10th.</p>
-          <p class="note">Same founding offer on every seat.</p>
-          <a href="#contact" class="btn btn-ink btn-lg">Book a demo</a>
-        </article>
-        <article class="plan">
-          <h3>Enterprise</h3>
-          <p class="amt"><span class="ent">20+ seats</span></p>
-          <p class="was">Pricing built around your team.</p>
-          <p class="note">Larger teams, more than one site, or special requirements.</p>
-          <a href="mailto:info@hershelsigma.ai?subject=Hershel%20Enterprise%20(20%2B%20seats)" class="btn btn-line btn-lg">Contact us</a>
-        </article>
+      <h2 id="pricing-title">Try it free for a week.</h2>
+      <p>No commitment. Run it on your own floor and compare.</p>
+      <div class="ways">
+        <div id="contact">
+          <p class="who">1 to 20 seats</p>
+          <form class="optin" data-optin aria-labelledby="demo-title">
+            <h3 id="demo-title" data-optin-title>Book a demo</h3>
+            <p class="sub" data-optin-hide data-optin-sub>Pick a 30 minute time. You see it run and get your exact price.</p>
+            <div class="fields" data-optin-hide>
+              <p class="step" data-step hidden></p>
+              <div class="field"><label for="optin-email">Work email</label><input id="optin-email" name="email" type="email" autocomplete="email" maxlength="254" required /></div>
+              <fieldset class="more" data-more>
+                <div class="row">
+                  <div class="field"><label for="optin-first">First name</label><input id="optin-first" name="firstName" type="text" autocomplete="given-name" maxlength="80" required /></div>
+                  <div class="field"><label for="optin-last">Last name</label><input id="optin-last" name="lastName" type="text" autocomplete="family-name" maxlength="80" required /></div>
+                </div>
+                <div class="field"><label for="optin-phone">Best phone (optional)</label><input id="optin-phone" name="phone" type="tel" autocomplete="tel" maxlength="20" pattern="[0-9 +\(\)\-]{7,20}" /></div>
+                <label class="consent" for="optin-sms"><input id="optin-sms" name="smsConsent" type="checkbox" value="yes" /><span>I agree to get text messages from Hershel Sigma about my demo and my account. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. See our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms</a>.</span></label>
+                <div class="hp" aria-hidden="true"><label for="optin-website">Company website</label><input id="optin-website" name="company_website" type="text" tabindex="-1" autocomplete="off" /></div>
+              </fieldset>
+              <button type="submit" class="btn btn-ink btn-lg">Book my demo</button>
+            </div>
+            <div class="done" data-optin-done hidden>
+              <p class="lead" role="status" tabindex="-1" data-done-head></p>
+              <div class="book" data-book hidden>
+                <h4>Pick a time for your demo</h4>
+                <p class="sub">30 minutes on Google Meet. Times are Eastern.</p>
+                <div class="pick" data-book-pick>
+                  <div class="chips" role="group" aria-label="Day" data-book-days></div>
+                  <div class="chips" role="group" aria-label="Time" data-book-times></div>
+                  <p class="msg" role="status" data-book-note hidden></p>
+                  <button type="button" class="btn btn-ink btn-lg" data-book-go hidden></button>
+                  <p class="oops" role="alert" data-book-oops hidden>That didn't go through. Try another time, or email us at <a href="mailto:info@hershelsigma.ai">info@hershelsigma.ai</a>.</p>
+                </div>
+                <p class="msg" role="status" data-book-done hidden></p>
+              </div>
+              <p class="next" data-done-next>Someone from our team will reach out shortly to set up a time.</p>
+              <div class="expect">
+                <h4>On the demo</h4>
+                <ul>
+                  <li>A walk through how Hershel would run your calls, callbacks and phone numbers</li>
+                  <li>Your price per seat</li>
+                </ul>
+              </div>
+            </div>
+            <p class="oops" role="alert" data-optin-oops hidden>Something went wrong. Email us at <a href="mailto:info@hershelsigma.ai">info@hershelsigma.ai</a>.</p>
+          </form>
+        </div>
+        <div>
+          <p class="who">20+ seats</p>
+          <article class="big-team">
+            <h3>Pricing built around your team</h3>
+            <p>For larger teams, more than one site or special requirements.</p>
+            <a href="mailto:info@hershelsigma.ai?subject=Hershel%20Sigma%20for%2020%2B%20seats" class="btn btn-line btn-lg">Contact us</a>
+          </article>
+        </div>
       </div>
-      <p class="fine">A seat is one rep login. Calling minutes are billed through your own carrier or our affiliate Sigma Voice. Paying yearly costs less; ask on your demo.</p>
-    </div>
-    <div class="price" id="contact">
-      <div><h2>Book a demo or reserve your server.</h2></div>
-      <form class="optin" data-optin aria-labelledby="demo-title">
-        <h3 id="demo-title" data-optin-title>Book a demo</h3>
-        <p class="sub" data-optin-hide data-optin-sub>Two quick steps, then pick a 30-minute time on our calendar, or we'll reach out to set one up.</p>
-        <div class="fields" data-optin-hide>
-          <p class="step" data-step hidden></p>
-          <div class="field"><label for="optin-email">Work email</label><input id="optin-email" name="email" type="email" autocomplete="email" maxlength="254" required /></div>
-          <fieldset class="more" data-more>
-            <div class="row">
-              <div class="field"><label for="optin-first">First name</label><input id="optin-first" name="firstName" type="text" autocomplete="given-name" maxlength="80" required /></div>
-              <div class="field"><label for="optin-last">Last name</label><input id="optin-last" name="lastName" type="text" autocomplete="family-name" maxlength="80" required /></div>
-            </div>
-            <div class="field"><label for="optin-phone">Best phone (optional)</label><input id="optin-phone" name="phone" type="tel" autocomplete="tel" maxlength="20" pattern="[0-9 +\(\)\-]{7,20}" /></div>
-            <label class="consent" for="optin-sms"><input id="optin-sms" name="smsConsent" type="checkbox" value="yes" /><span>I agree to get text messages from Hershel Sigma about my demo and my account. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. See our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms</a>.</span></label>
-            <div class="hp" aria-hidden="true"><label for="optin-website">Company website</label><input id="optin-website" name="company_website" type="text" tabindex="-1" autocomplete="off" /></div>
-          </fieldset>
-          <button type="submit" class="btn btn-ink btn-lg">Book my demo</button>
-        </div>
-        <div class="done" data-optin-done hidden>
-          <p class="lead" role="status" tabindex="-1" data-done-head></p>
-          <div class="book" data-book hidden>
-            <h4>Pick a time for your demo</h4>
-            <p class="sub">30 minutes on Google Meet. Times are Eastern.</p>
-            <div class="pick" data-book-pick>
-              <div class="chips" role="group" aria-label="Day" data-book-days></div>
-              <div class="chips" role="group" aria-label="Time" data-book-times></div>
-              <p class="msg" role="status" data-book-note hidden></p>
-              <button type="button" class="btn btn-ink btn-lg" data-book-go hidden></button>
-              <p class="oops" role="alert" data-book-oops hidden>That didn't go through. Try another time, or email us at <a href="mailto:info@hershelsigma.ai">info@hershelsigma.ai</a>.</p>
-            </div>
-            <p class="msg" role="status" data-book-done hidden></p>
-          </div>
-          <p class="next" data-done-next>Someone from our team will reach out shortly to set up a time.</p>
-          <div class="expect">
-            <h4>On the demo</h4>
-            <ul>
-              <li>A walk through how Hershel would run your calls, callbacks and phone numbers</li>
-              <li>Your price per seat</li>
-            </ul>
-          </div>
-        </div>
-        <p class="oops" role="alert" data-optin-oops hidden>Something went wrong. Email us at <a href="mailto:info@hershelsigma.ai">info@hershelsigma.ai</a>.</p>
-      </form>
+      <p class="fine">Calling minutes are billed separately, through your own carrier or Sigma Voice.</p>
     </div>
   </section>
 </main>
-
-<dialog class="saleprompt" data-saleprompt aria-labelledby="sale-title">
-  <p class="eyebrow">Founding sale</p>
-  <h2 id="sale-title">Lock in the founding sale.</h2>
-  <p>First week of dialing free, setup waived, half price for your first month. Ends December 31.</p>
-  <div class="row"><button type="button" class="btn btn-sale btn-lg" data-sale-go="reserve">Reserve your server</button><button type="button" class="btn btn-line btn-lg" data-sale-go="demo">Book a demo</button></div>
-  <button type="button" class="x" data-sale-close>Close</button>
-</dialog>
 
 <footer class="foot">
   <div class="wrap">
     <div class="cols">
       <div class="brand"><a href="#top" class="wordmark" aria-label="Hershel Sigma AI, back to top"><b>H<span>Σ</span>RSHEL</b></a><p>AI contact center and outbound sales platform.</p></div>
-      <div><h2>Platform</h2><ul><li><a href="#platform">Agentic Manager</a></li><li><a href="#platform">Compliance Shield</a></li><li><a href="/crm">CRM</a></li></ul></div>
-      <div><h2>Guides</h2><ul><li><a href="/ai-dialer">What is an AI dialer?</a></li><li><a href="/predictive-dialer">What is a predictive dialer?</a></li><li><a href="/managed-dialer">What is a managed dialer?</a></li><li><a href="/power-dialer-vs-predictive-dialer">Power dialer vs predictive dialer</a></li><li><a href="/spam-likely">Spam Likely calls</a></li><li><a href="/dial-level-calculator">Dial level calculator</a></li><li><a href="/vicidial-alternative">Hershel Sigma vs ViciDial</a></li></ul></div>
+      <div><h2>Platform</h2><ul><li><a href="#ai-manager">AI Manager</a></li><li><a href="#the-shield">The Shield</a></li><li><a href="#voicemail">In-house AMD</a></li><li><a href="/crm">CRM</a></li></ul></div>
+      <div><h2>Guides</h2><ul><li><a href="/ai-dialer">What is an AI dialer?</a></li><li><a href="/predictive-dialer">What is a predictive dialer?</a></li><li><a href="/managed-dialer">What is a managed dialer?</a></li><li><a href="/power-dialer-vs-predictive-dialer">Power dialer vs predictive dialer</a></li><li><a href="/spam-likely">Spam Likely calls</a></li><li><a href="/dial-level-calculator">Dial level calculator</a></li></ul></div>
       <div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="https://sigmavoice.ai">Sigma Voice</a></li><li><a href="#pricing">Pricing</a></li><li><a href="mailto:info@hershelsigma.ai">Contact</a></li><li><a href="/support">Support</a></li><li><a href="https://status.hershelsigma.ai">Status</a></li></ul></div>
       <div><h2>Legal</h2><ul><li><a href="/terms">Terms of Service</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/security">Security</a></li><li><a href="/terms-and-conditions">Terms and Conditions</a></li></ul></div>
     </div>
@@ -780,51 +734,21 @@ html { scroll-padding-top: 44px; }
   const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 8);
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-  // ---------- sample day for the charts: 9:00 AM to 2:40 PM in 5-minute steps ----------
-  let seed = 11;
-  const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const START = 540, NOW = 880, END = 1200, STEP = 5;
-  const times = [];
-  for (let m = START; m <= NOW; m += STEP) times.push(m);
-  const LEVEL_STEPS = [[540, 2.0], [580, 2.2], [620, 2.4], [665, 2.6], [710, 2.4], [750, 2.2], [790, 2.6], [842, 2.2], [879, 2.4]];
-  const series = {
-    level: times.map((m) => LEVEL_STEPS.reduce((v, [t, l]) => (m >= t ? l : v), 2.0)),
-    drop: times.map((m, i) => {
-      let v = 1.9 + Math.sin(i / 6) * 0.4 + (rand() - 0.5) * 0.3;
-      if (m >= 825 && m <= 845) v = 2.4 + (m - 825) / 50;
-      else if (m > 845) v = 2.8 - (m - 845) / 50;
-      return Math.round(Math.max(1.2, Math.min(2.8, v)) * 100) / 100;
-    }),
-  };
-  series.drop[series.drop.length - 1] = 2.1;
-  const METRICS = {
-    drop: { min: 0, max: 4, ticks: [0, 1, 2, 3, 4], tick: (t) => `${t}%` },
-    level: { min: 1.6, max: 3.0, ticks: [1.6, 2.0, 2.4, 2.8], tick: (t) => t.toFixed(1), step: true },
-  };
-  const MARKS = [665, 710, 750, 790, 842, 879];
-  function renderChart(el) {
-    const key = el.dataset.chart; const M = METRICS[key]; const data = series[key];
-    const W = el.clientWidth, H = el.clientHeight; if (!W || !H) return;
-    const pad = { l: 40, r: 16, t: 14, b: 26 };
-    const x = (m) => pad.l + (m - START) / (END - START) * (W - pad.l - pad.r);
-    const y = (v) => pad.t + (1 - (v - M.min) / (M.max - M.min)) * (H - pad.t - pad.b);
-    let s = `<rect class="c-future" x="${x(NOW)}" y="${pad.t}" width="${x(END) - x(NOW)}" height="${H - pad.t - pad.b}"></rect>`;
-    for (const t of M.ticks) s += `<line class="c-grid" x1="${pad.l}" x2="${W - pad.r}" y1="${y(t)}" y2="${y(t)}"></line><text class="c-lab" x="${pad.l - 8}" y="${y(t) + 4}" text-anchor="end">${M.tick(t)}</text>`;
-    for (const h of [9, 11, 13, 15, 17, 19]) s += `<text class="c-lab" x="${x(h * 60)}" y="${H - 6}" text-anchor="middle">${h > 12 ? h - 12 : h} ${h >= 12 ? 'PM' : 'AM'}</text>`;
-    let d = '';
-    data.forEach((v, i) => { const px = x(times[i]).toFixed(1), py = y(v).toFixed(1); d += i === 0 ? `M${px},${py}` : (M.step ? `H${px}V${py}` : `L${px},${py}`); });
-    s += `<path class="c-area" d="${d}V${y(M.min)}H${x(times[0])}Z"></path><path class="c-line" d="${d}"></path>`;
-    if (M.ref != null) s += `<line class="c-ref" x1="${pad.l}" x2="${W - pad.r}" y1="${y(M.ref)}" y2="${y(M.ref)}"></line><text class="c-lab" x="${W - pad.r + 8}" y="${y(M.ref) + 4}">${M.refLabel}</text>`;
-    if (el.dataset.marks) for (const m of MARKS) { const i = Math.min(data.length - 1, times.indexOf(m - (m % STEP))); s += `<circle class="c-mark" cx="${x(m)}" cy="${y(data[i])}" r="3.5"></circle>`; }
-    const nx = x(times[times.length - 1]), ny = y(data[data.length - 1]);
-    s += `<line class="c-now" x1="${nx}" x2="${nx}" y1="${pad.t}" y2="${H - pad.b}"></line><circle class="c-dot" cx="${nx}" cy="${ny}" r="4"></circle>`;
-    el.innerHTML = `<svg width="${W}" height="${H}" aria-hidden="true">${s}</svg>`;
-  }
-  const renderCharts = () => $$('[data-chart]').forEach(renderChart);
-
-  // ---------- fit the floor picture to its frame ----------
+  // ---------- the dashboard picture: sample data, ticks along while it is on screen ----------
   const screen = document.querySelector('[data-screen]');
   const scale = document.querySelector('[data-scale]');
+  let seed = 11;
+  const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const wave = (n, base, swing, noise) => Array.from({ length: n }, (_, i) => base + Math.sin(i / 5) * swing + (rand() - 0.5) * noise);
+  const line = (el, data, lo, hi, limit) => {
+    const W = el.clientWidth, H = el.clientHeight; if (!W || !H) return;
+    const x = (i) => i / (data.length - 1) * (W - 6), y = (v) => H - (v - lo) / (hi - lo) * H;
+    const d = data.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');
+    const top = limit ? `<line x1="0" x2="${W}" y1="${y(limit)}" y2="${y(limit)}" stroke="var(--line-strong)" stroke-dasharray="5 5"></line>` : '';
+    el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">${top}<path d="${d}V${H}H0Z" fill="var(--ink)" opacity=".07"></path><path d="${d}" fill="none" stroke="var(--ink)" stroke-width="${limit ? 1.8 : 1.4}" stroke-linejoin="round"></path><circle cx="${x(data.length - 1)}" cy="${y(data[data.length - 1])}" r="${limit ? 3.5 : 2.2}" fill="var(--ink)"></circle></svg>`;
+  };
+  const drops = wave(64, 1.9, 0.45, 0.35); drops[63] = 2.1;
+  const sparks = { answered: wave(24, 5, 1.2, 1), wait: wave(24, 5, 1.5, 1.2), rate: wave(24, 5, 0.8, 1.4) };
   function fit() {
     const w = screen.clientWidth; if (!w) return;
     const k = w < 700 ? Math.max(w / 1280, 0.5) : w / 1280;
@@ -832,83 +756,33 @@ html { scroll-padding-top: 44px; }
     screen.style.height = `${Math.round(780 * k)}px`;
   }
   let rz;
-  new ResizeObserver(() => { clearTimeout(rz); rz = setTimeout(() => { fit(); renderCharts(); }, 60); }).observe(document.body);
-  fit(); renderCharts();
-  if (document.fonts) document.fonts.ready.then(() => { fit(); renderCharts(); });
+  new ResizeObserver(() => { clearTimeout(rz); rz = setTimeout(fit, 60); }).observe(document.body);
+  fit();
+  line(document.querySelector('[data-area]'), drops, 0, 3.6, 3);
+  $$('[data-spark]').forEach((el) => line(el, sparks[el.dataset.spark], 0, 9));
 
-  // ---------- the floor picture ticks along while it is on screen ----------
-  const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
-  const clockLabel = (sec) => { const h = Math.floor(sec / 3600), m = Math.floor(sec / 60) % 60; return `${h > 12 ? h - 12 : h}:${String(m).padStart(2, '0')} PM`; };
-  let clock = NOW * 60 + 67;
-  const LABEL = { call: 'On call', wait: 'Waiting', wrap: 'Wrapping up', paused: 'Paused' };
-  const DOT = { call: 'dot', wait: 'dot idle', wrap: 'dot idle', paused: 'dot warn' };
-  const OUTCOMES = ['Appointment set', 'Callback', 'Not interested', 'No answer', 'Not interested', 'No answer', 'Callback'];
-  const span = { wait: [6, 22], call: [45, 190], wrap: [8, 22] };
-  const rnd = (a, b) => a + Math.floor(Math.random() * (b - a));
-  const reps = [
-    { id: 'dana', name: 'Dana', state: 'paused', t: 750, calls: 41, contacts: 8, sets: 0, fixed: true },
-    { id: 'alex', name: 'Alex', state: 'call', t: 192, calls: 142, contacts: 31, sets: 3 },
-    { id: 'maya', name: 'Maya', state: 'wait', t: 31, calls: 128, contacts: 29, sets: 3 },
-    { id: 'chris', name: 'Chris', state: 'wait', t: 14, calls: 119, contacts: 24, sets: 2 },
-    { id: 'sam', name: 'Sam', state: 'wrap', t: 41, calls: 97, contacts: 22, sets: 2 },
-    { id: 'jordan', name: 'Jordan', state: 'call', t: 65, calls: 76, contacts: 15, sets: 1 },
-  ];
-  reps.forEach((r) => { if (!r.fixed) r.until = r.t + rnd(...span[r.state]); });
-  const floor = { drop: 2.1, wait: 27, level: 2.4, sets: 11, lastMove: 0 };
+  const day = { dialed: 4286, answered: 1012, dropped: 21, wait: 24, sets: 11 };
   const set = (k, v) => $$(`[data-v="${k}"]`).forEach((el) => { el.textContent = v; });
-  function renderRep(r, flash) {
-    const row = document.querySelector(`[data-rep="${r.id}"]`);
-    const f = (k) => row.querySelector(`[data-f="${k}"]`);
-    const alert = r.state === 'paused' && r.t >= 480;
-    row.dataset.alert = String(alert);
-    f('state').textContent = LABEL[r.state];
-    f('dot').className = alert ? 'dot bad' : DOT[r.state];
-    f('t').textContent = fmt(r.t);
-    f('flag').textContent = alert ? 'long pause' : '';
-    f('calls').textContent = r.calls; f('contacts').textContent = r.contacts; f('sets').textContent = r.sets;
-    if (r.last) f('last').textContent = r.last;
-    if (flash) { row.classList.add('changed'); setTimeout(() => row.classList.remove('changed'), 700); }
-  }
-  const feedEl = document.querySelector('[data-feed]');
-  function feed(text, icon) {
-    const li = document.createElement('li'); li.className = 'new';
-    li.innerHTML = `<svg class="i"><use href="#i-${icon}"></use></svg><div><span></span><time></time></div>`;
-    li.querySelector('span').textContent = text; li.querySelector('time').textContent = clockLabel(clock);
-    feedEl.prepend(li); while (feedEl.children.length > 5) feedEl.lastElementChild.remove();
-    setTimeout(() => li.classList.remove('new'), 1600);
-  }
-  let tick = 0;
+  const feed = document.querySelector('[data-feed]');
+  const NEWS = ['Raised the dial level to 2.7. Reps were waiting.', 'Lowered the dial level to 2.5. Drops were climbing.', 'Took one blocked number out of use.', 'Started the next pass on Web leads.'];
+  let tick = 0, clock = 14 * 60 + 41;
   function step() {
-    tick++; clock++;
-    for (const r of reps) {
-      r.t++;
-      if (r.fixed || r.t < r.until) { renderRep(r, false); continue; }
-      if (r.state === 'wait') { r.state = 'call'; r.calls++; r.contacts++; }
-      else if (r.state === 'call') {
-        r.state = 'wrap';
-        const o = Math.random() < 0.2 ? 0 : rnd(1, OUTCOMES.length); r.last = OUTCOMES[o];
-        if (o === 0) { r.sets++; floor.sets++; feed(`Sent the closer brief for ${r.name}'s appointment.`, 'doc'); }
-      } else { r.state = 'wait'; r.calls += rnd(1, 4); }
-      r.t = 0; r.until = rnd(...span[r.state]);
-      renderRep(r, true);
+    tick++;
+    day.dialed += 1 + (tick % 3); if (tick % 2) day.answered++;
+    if (tick % 50 === 0) day.dropped++;
+    if (tick % 5 === 0) day.wait = Math.max(17, Math.min(29, day.wait + (rand() > 0.5 ? 1 : -1)));
+    if (tick % 21 === 0) day.sets++;
+    if (tick % 60 === 0) clock++;
+    if (tick % 12 === 0) {
+      const li = document.createElement('li'), at = document.createElement('time');
+      li.textContent = NEWS[(tick / 12 - 1) % NEWS.length];
+      at.textContent = `${Math.floor(clock / 60) - 12}:${String(clock % 60).padStart(2, '0')} PM`;
+      li.append(at); feed.prepend(li);
+      if (feed.children.length > 3) feed.lastElementChild.remove();
     }
-    if (tick % 4 === 0) {
-      floor.drop = Math.max(1.2, Math.min(2.9, floor.drop + (Math.random() - 0.5) * 0.14));
-      floor.wait = Math.max(19, Math.min(40, floor.wait + Math.round((Math.random() - 0.47) * 3)));
-    }
-    if (tick - floor.lastMove > 14) {
-      if (floor.wait > 34 && floor.drop < 2.3 && floor.level < 3.0) {
-        floor.level = Math.round((floor.level + 0.2) * 10) / 10; floor.lastMove = tick;
-        feed(`Raised dial level to ${floor.level.toFixed(1)}. Reps were waiting.`, 'gauge');
-      } else if (floor.drop > 2.6 && floor.level > 1.8) {
-        floor.level = Math.round((floor.level - 0.2) * 10) / 10; floor.lastMove = tick;
-        feed(`Lowered dial level to ${floor.level.toFixed(1)}. Drops climbing.`, 'gauge');
-      }
-    }
-    set('drop', `${floor.drop.toFixed(1)}%`); set('wait', `${floor.wait}s`); set('level', floor.level.toFixed(1)); set('sets', String(floor.sets));
-    const dana = reps[0];
-    document.querySelector('[data-status]').textContent = `Dialing on pace. Dana has been paused ${Math.floor(dana.t / 60)} minutes.`;
-    document.querySelector('[data-clock]').textContent = `Live · ${clockLabel(clock)} CT`;
+    set('dialed', day.dialed.toLocaleString('en-US')); set('answered', day.answered.toLocaleString('en-US')); set('dropped', day.dropped);
+    set('drop', `${(day.dropped / day.answered * 100).toFixed(1)}%`); set('rate', `${(day.answered / day.dialed * 100).toFixed(1)}%`);
+    set('wait', `${day.wait}s`); set('sets', day.sets); set('week', 49 + day.sets); set('month', 236 + day.sets);
   }
   let timer = null, visible = false;
   const run = () => { const on = visible && !document.hidden; if (on && !timer) timer = setInterval(step, 1000); else if (!on && timer) { clearInterval(timer); timer = null; } };
@@ -916,8 +790,8 @@ html { scroll-padding-top: 44px; }
   document.addEventListener('visibilitychange', run);
 })();
 </script>
+<script src="/assets/graphics.js" defer></script>
 <script src="/assets/opt-in.js" defer></script>
-<script src="/assets/sale.js" defer></script>
 <script src="/assets/chat.js" defer></script>
 </body>
 </html>

@@ -1,15 +1,16 @@
 # Hershel Sigma AI
 
-> Hershel is a managed AI contact center and outbound sales platform for sales teams of 5 to 50+ seats in home services, roofing, insurance and B2B or financial sales. One place to call new leads, work a list, take callbacks and set appointments, with AI running the dial pace and the phone numbers. Made by Hershel Sigma LLC.
+> Hershel is a managed AI predictive dialer, contact center and outbound sales platform for small to mid-sized sales teams in home services, roofing, insurance and B2B or financial sales. One place to call new leads, work a list, take callbacks and set appointments, with AI running the dial pace and the phone numbers. Made by Hershel Sigma LLC.
 
-Hershel Sigma builds the rep console, the manager dashboard, the pacing AI and Compliance Shield in-house. Each client runs on its own dedicated cloud server, and Hershel Sigma manages it 24/7.
+Hershel Sigma builds the rep console, the manager dashboard, the pacing AI and the Shield in-house. Each client runs on its own dedicated cloud server, and Hershel Sigma manages it 24/7.
 
 ## What it does
 
 - **Predictive and power dialing:** dial ahead for the whole floor, or give each rep up to 4 lines of their own.
-- **Agentic Manager (AI pacing):** reads live calls and sets the dial pace so reps talk to as many people as possible while the drop rate stays under the limit the team sets. It also resets lists and reports on rep performance.
-- **Compliance Shield (caller ID protection):** watches every outbound number for spam labels and carrier refusals, replaces flagged numbers with ones in the same area code, and catches carrier problems that standard call records miss.
-- **Voicemail detection:** listens in real time as each call connects, so fewer voicemails reach reps.
+- **AI Manager (AI pacing):** reads live calls and sets the dial pace so reps talk to as many people as possible while the drop rate stays under the limit the team sets. It also resets lists and reports on rep performance.
+- **The Shield (caller ID protection):** watches every outbound number for spam labels and carrier refusals, replaces flagged numbers with ones in the same area code, and catches carrier problems that standard call records miss.
+- **Voicemail detection (AMD):** Hershel Sigma built its AMD in-house to tell a person from a recording. It caught up to 97.4% of voicemails across more than 1.1 million live client calls. On one floor, over eight dialing days, with the leads split between the two, reps got 19 voicemails in every 100 calls they took, against 43 with standard AMD.
+- **Command:** a manager asks "why are reps waiting?" and gets the cause (pace, lists, reps, caller IDs or carrier) and the fix to approve.
 - **Callbacks and new leads:** a lead who calls back rings the team with their record on screen, and new web leads go straight into the calling list.
 - **Closable (AI closer briefs):** transcribes each appointment call, writes a brief for the closer and posts it to the contact in the CRM before the appointment.
 - **CRM:** contacts with call history and recordings, deals in stages the team names itself, and one calendar for bookings and callbacks.
@@ -20,26 +21,22 @@ Hershel connects to GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM
 
 ## Who it is for
 
-B2B and B2C sales teams of 5 to 50+ seats that win business on the phone and don't want to hire a dialer administrator. Hershel Sigma runs the server, the dial pace and the caller IDs.
+Small to mid-sized B2B and B2C sales teams that win business on the phone and don't want to hire a dialer administrator. Hershel Sigma runs the server, the dial pace and the caller IDs.
 
 - Roofing and home services: new web leads get a call within seconds when a rep is free, and callbacks ring the team
 - Insurance: agents work lead lists and scheduled callbacks from one screen
 - B2B and financial sales: reps book appointments, and the closer gets a brief before each one
 
-Teams above 20 seats get Enterprise pricing.
-
 ## Pricing
 
-Fully managed. Pricing is per seat, with a 3 seat minimum: one rate for 1 to 10 seats, a lower rate on each seat from 11 to 20, and Enterprise pricing above 20. A seat is one rep login. Paying yearly costs less. Calling minutes are billed through your own carrier or the affiliate Sigma Voice. Founding sale through December 31: first week of dialing free, setup waived and half price for your first month. Get an exact price on a demo at https://hershelsigma.ai/#contact, or email info@hershelsigma.ai for Enterprise.
+Fully managed and priced per seat. The exact price is given on a demo at https://hershelsigma.ai/#contact; teams above 20 seats can email info@hershelsigma.ai. A free week comes with no commitment. Calling minutes are billed separately, through your own carrier or the affiliate Sigma Voice.
 
 ## Guides
 
 - [What is an AI dialer?](https://hershelsigma.ai/ai-dialer): how AI runs dial pace, caller IDs and call notes, and how an AI dialer differs from power, predictive and progressive dialers
 - [What is a predictive dialer?](https://hershelsigma.ai/predictive-dialer): how predictive dialing works, the three settings that decide its results (dial level, drop rate, agent wait time), and how it compares to power, progressive and preview dialers
-- [Hershel Sigma vs ViciDial](https://hershelsigma.ai/vicidial-alternative): a comparison for teams looking for a ViciDial alternative, covering hosting, pacing, caller IDs, call notes and pricing
 - [CRM with a built-in dialer](https://hershelsigma.ai/crm): what is in the Hershel Sigma CRM
 - [What is a managed dialer?](https://hershelsigma.ai/managed-dialer): what a managed dialer service includes, how it differs from self-run dialers and self-managed cloud dialers, and the questions to ask a provider
-- [AI dialer for solar](https://hershelsigma.ai/solar-dialer): what a solar appointment-setting floor needs from a dialer (pace, caller IDs, closer handoff, no double-booking) and how an AI dialer handles each
 - [Power dialer vs predictive dialer](https://hershelsigma.ai/power-dialer-vs-predictive-dialer): how power, parallel and predictive dialers decide when to dial, what each costs a floor in rep wait and upkeep, the three ways floors run predictive today, and which type fits which floor
 - [Spam Likely calls](https://hershelsigma.ai/spam-likely): why outbound calls show Spam Likely, Scam Likely or Potential Spam, which analytics company labels for AT&T, T-Mobile and Verizon, how to check and register numbers (Free Caller Registry), how to request a review, and how floors keep caller IDs healthy
 - [Dial level calculator](https://hershelsigma.ai/dial-level-calculator): a free calculator that estimates a predictive dialer's dial level (lines per agent) from answer rate, average dial time, talk and wrap time and target agent wait, with the formula: dial level = dial time / (answer rate x (talk + wait))
