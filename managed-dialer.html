@@ -78,13 +78,13 @@
         },
         {
           "@type": "Question",
-          "name": "Is a managed dialer more expensive than seat-based software?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It depends on floor size and what your team's time is worth. Seat-based software charges per agent per month and leaves the tuning and number work with you. A managed dialer puts that work in the price, so compare the full cost, including manager hours spent running the dialer and talk time lost when it runs badly. Hershel is fully managed. Pricing is per seat, and you get your exact price on a demo. You can try it free for a week, with no commitment." }
+          "name": "Is a managed dialer more expensive than a self-managed cloud dialer?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It depends on floor size and what your team's time is worth. A self-managed cloud dialer charges per agent per month and leaves the tuning and number work with you. A managed dialer puts that work in the price, so compare the full cost, including manager hours spent running the dialer and talk time lost when it runs badly. Hershel Sigma is fully managed. Pricing is per seat, and you get your exact price on a demo. You can try it free for a week, with no commitment." }
         },
         {
           "@type": "Question",
           "name": "Do I keep control of my campaigns and lists?",
-          "acceptedAnswer": { "@type": "Answer", "text": "You should. The floor decides which lists to dial, the campaign hours, the scripts and the drop-rate ceiling, and the provider runs the dialer inside those limits. With Hershel, managers see and manage the floor, campaigns and lists in the Hershel Sigma dashboard." }
+          "acceptedAnswer": { "@type": "Answer", "text": "You should. The floor decides which lists to dial, the campaign hours, the scripts and the drop-rate ceiling, and the provider runs the dialer inside those limits. With Hershel Sigma, managers see and manage the floor, campaigns and lists in the Hershel Sigma dashboard." }
         },
         {
           "@type": "Question",
@@ -131,30 +131,30 @@
   <p>The operating work usually covers five areas:</p>
   <ul>
     <li><strong>Server:</strong> hosting, capacity, backups and updates that do not break a campaign mid-shift.</li>
-    <li><strong>Carriers:</strong> the phone trunks that carry the calls, and the calls those trunks refuse.</li>
+    <li><strong>Carriers:</strong> connecting the phone lines that carry the calls and watching how they perform.</li>
     <li><strong>Caller IDs:</strong> buying numbers, rotating them and retiring the ones that get flagged as spam.</li>
     <li><strong>Dial pace:</strong> how many lines to dial per agent as the list, the hour and the headcount change.</li>
     <li><strong>Monitoring:</strong> watching all of the above whenever the floor is open, and fixing problems before agents feel them.</li>
   </ul>
   <p>Hosted is not the same as managed: a hosted dialer lives on the vendor's servers, but your team still runs it. When AI handles the pace and number work inside a managed service, the result is a managed AI dialer. The guide to <a href="/ai-dialer">what an AI dialer is</a> explains that control loop.</p>
 
-  <h2>Managed dialer vs self-run and seat-based dialers</h2>
+  <h2>Managed dialer vs self-run and self-managed cloud dialers</h2>
   <p>Outbound floors run their dialing one of three ways, and the real difference is who does the daily operating work and how you pay for it.</p>
   <div class="table-wrap">
     <table>
-      <thead><tr><th>Factor</th><th>Self-run dialer</th><th>Seat-based cloud dialer</th><th>Managed AI dialer</th></tr></thead>
+      <thead><tr><th>Factor</th><th>Self-run dialer</th><th>Self-managed cloud dialer</th><th>Managed AI dialer</th></tr></thead>
       <tbody>
         <tr><td>Who hosts</td><td>You, on your own or rented servers</td><td>The vendor, usually on shared infrastructure</td><td>The vendor, ideally on a server dedicated to your floor</td></tr>
         <tr><td>Who tunes pace</td><td>Your admin, by hand</td><td>Your manager, through the vendor's settings</td><td>AI, within limits the floor sets, with the vendor watching</td></tr>
         <tr><td>Who manages caller IDs</td><td>You: buying, rotating and retiring numbers</td><td>Mostly you, sometimes with paid add-on tools</td><td>The vendor and its AI, which rotate out flagged numbers</td></tr>
-        <tr><td>Who watches carriers</td><td>You</td><td>The vendor watches its platform; campaign-level problems usually reach you first</td><td>The vendor, including refusals that call records hide</td></tr>
+        <tr><td>Who watches carriers</td><td>You</td><td>The vendor watches its platform; campaign-level problems usually reach you first</td><td>The vendor, on every campaign</td></tr>
         <tr><td>Who fixes it at 9am when calls stop</td><td>Your admin, if they are in and know where to look</td><td>You, working a support ticket with the vendor</td><td>The vendor, whose monitoring should catch it first</td></tr>
-        <tr><td>Pricing model</td><td>Little or no software cost; you pay for servers, carriers and admin time</td><td>Per agent per month, plus calling minutes and add-ons</td><td>Per seat or a flat monthly rate, with the operating work included. Hershel is per seat</td></tr>
+        <tr><td>Pricing model</td><td>Little or no software cost; you pay for servers, carriers and admin time</td><td>Per agent per month, plus calling minutes and add-ons</td><td>Per seat or a flat monthly rate, with the operating work included. Hershel Sigma is per seat</td></tr>
         <tr><td>Best for</td><td>Teams with a strong in-house dialer admin</td><td>Small teams that want to start fast</td><td>Floors where talk time is the product</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Each option fits a different floor. A <strong>self-run dialer</strong> gives you the most control and the smallest software bill, and suits teams with an in-house admin who knows the dialer and the carriers. The cost is time: every flagged number and slow morning lands on that person. A <strong>seat-based cloud dialer</strong> suits small teams that want to start fast and budget per head, though settings and numbers stay your job and the bill grows with every seat. A <strong>managed AI dialer</strong> suits floors where talk time is the product: when idle agents and burned numbers cost money every hour, paying a provider to run the dialer can cost less than running it yourself.</p>
+  <p>Each option fits a different floor. A <strong>self-run dialer</strong> gives you the most control and the smallest software bill, and suits teams with an in-house admin who knows the dialer and the carriers. The cost is time: every flagged number and slow morning lands on that person. A <strong>self-managed cloud dialer</strong> suits small teams that want to start fast and budget per head, though settings and numbers stay your job and the bill grows with every seat. A <strong>managed AI dialer</strong> suits floors where talk time is the product: when idle agents and burned numbers cost money every hour, paying a provider to run the dialer can cost less than running it yourself.</p>
 
   <h2>What a managed dialer should include</h2>
   <p>A complete managed dialer covers the whole operating job, and you can hold any provider against this checklist:</p>
@@ -162,23 +162,24 @@
     <li><strong>A dedicated server.</strong> Your dialer should run on a server set aside for your floor, so another client's call volume cannot slow your campaigns.</li>
     <li><strong>24/7 monitoring.</strong> The dialer, carriers and numbers should be watched around the clock, not only when you open a ticket.</li>
     <li><strong>Pace tuning.</strong> The dial level should change through the shift based on drop rate and agent wait time, and hold the drop rate under the ceiling the floor sets. Drop rate here means drops divided by answered calls.</li>
-    <li><strong>Caller ID rotation.</strong> Numbers that pick up spam flags or get refused should come out of rotation and be replaced before answer rates sag.</li>
+    <li><strong>Caller ID rotation.</strong> Numbers that pick up spam flags should come out of rotation and be replaced before answer rates sag.</li>
     <li><strong>Voicemail detection.</strong> Ask what share of voicemails it catches on live calls, and how long a real person waits while it listens. Hershel Sigma's in-house AMD caught up to 97.4% across more than 1.1 million live client calls.</li>
-    <li><strong>Carrier monitoring.</strong> Carriers refuse calls at their own channel and calls-per-second limits, and those refusals can look like ordinary failed calls in standard reports. The provider should catch them.</li>
+    <li><strong>Carrier monitoring.</strong> The provider should watch the carrier's response to every call as well as the dialer's own reports.</li>
+    <li><strong>A supported phone engine.</strong> Many dialers run on Asterisk, the software that places the calls. <a href="https://docs.asterisk.org/About-the-Project/Asterisk-Versions/" rel="noopener">Asterisk 18 stopped getting security fixes in October 2025</a>. Hershel Sigma runs Asterisk 22, which gets them until October 2029.</li>
     <li><strong>Call notes to your CRM.</strong> Booked appointments should reach your CRM with notes on what the prospect said, so closers walk in prepared and setters keep dialing.</li>
     <li><strong>Alerts only when a human must act.</strong> A text for every small change trains managers to ignore alerts. Routine fixes should happen quietly.</li>
     <li><strong>Clear pricing.</strong> You should know the price per seat, any setup fee and what is billed on top before you buy.</li>
   </ul>
 
   <div class="callout">
-    <h3>How Hershel runs a floor</h3>
-    <p>Hershel is an AI contact center and outbound sales platform. Hershel Sigma builds the rep console, the manager dashboard, the pacing AI and the Shield in-house, and each client runs on its own dedicated cloud server.</p>
+    <h3>How Hershel Sigma runs a floor</h3>
+    <p>Hershel Sigma is an AI contact center and outbound sales platform. The rep console, the manager dashboard, the pacing AI and the Shield are built in-house, and each client runs on its own dedicated cloud server.</p>
     <ul>
       <li><strong>AI Manager</strong> reads live campaign stats and adjusts the dial level so agents talk to as many people as possible while the drop rate stays under the ceiling the floor sets.</li>
       <li><strong>The Shield</strong> balances calls across caller IDs, matches area codes, and monitors SIP responses and answer rates to flag numbers and automatically swap them out for new ones. It works with the floor's own carrier account.</li>
       <li><strong>Closable</strong> transcribes every appointment-set call and posts a closer brief on the contact in your CRM before the appointment, and booked leads stop getting dialed, so no prospect gets a second call.</li>
     </ul>
-    <p>Each client gets its own dedicated dialer server, and <a href="/">Hershel</a> runs it as a fully managed service, 24/7. Reps work in Hershel's web rep console, and managers run the floor, campaigns and lists from the Hershel Sigma dashboard. Hershel was built by operators who ran high-volume sales floors.</p>
+    <p>Each client gets its own dedicated dialer server, and <a href="/">Hershel Sigma</a> runs it as a fully managed service, 24/7. Reps work in Hershel Sigma's web rep console, and managers run the floor, campaigns and lists from the Hershel Sigma dashboard. Hershel Sigma was built by operators who ran high-volume sales floors.</p>
   </div>
 
   <h2>Questions to ask a managed dialer provider</h2>
@@ -187,7 +188,7 @@
     <li><strong>Is my dialer server dedicated to my floor, or shared with other clients?</strong> On shared capacity, someone else's busy morning can become yours.</li>
     <li><strong>Who changes the dial pace during the day, and what limit does it respect?</strong> Ask how they calculate drop rate. Drops divided by answered calls is a stricter measure than drops divided by all dials.</li>
     <li><strong>What happens when a caller ID gets flagged?</strong> Find out who notices, how quickly the number is replaced and who buys the replacement.</li>
-    <li><strong>How do you catch carrier refusals that do not show up in call records?</strong> A provider that only reads dialer reports can miss a carrier quietly throwing calls away.</li>
+    <li><strong>Which version of Asterisk does it run on?</strong> If the answer is 18, ask when they plan to move, because that version no longer gets security fixes.</li>
     <li><strong>What will my managers be alerted about, and what do you handle without asking?</strong> You want few alerts, each one tied to a decision.</li>
     <li><strong>Do I keep control of my campaigns, lists and data?</strong> The floor should decide what gets dialed and when, and be able to export its lists.</li>
     <li><strong>What does a seat include, what is billed on top, and when does the rate change?</strong> The number of seats and the minutes you use are fair drivers. Surprise add-ons are not.</li>
@@ -204,12 +205,12 @@
       <p>A hosted dialer only moves the software onto the vendor's servers. Your team still sets the pace, buys and rotates numbers and troubleshoots when calls stop connecting. A managed dialer includes that operating work: the vendor runs the dialer day to day, not just the server it lives on.</p>
     </details>
     <details>
-      <summary>Is a managed dialer more expensive than seat-based software?</summary>
-      <p>It depends on floor size and what your team's time is worth. Seat-based software charges per agent per month and leaves the tuning and number work with you. A managed dialer puts that work in the price, so compare the full cost, including manager hours spent running the dialer and talk time lost when it runs badly. Hershel is fully managed. Pricing is per seat, and you get your exact price on a demo. You can try it free for a week, with no commitment.</p>
+      <summary>Is a managed dialer more expensive than a self-managed cloud dialer?</summary>
+      <p>It depends on floor size and what your team's time is worth. A self-managed cloud dialer charges per agent per month and leaves the tuning and number work with you. A managed dialer puts that work in the price, so compare the full cost, including manager hours spent running the dialer and talk time lost when it runs badly. Hershel Sigma is fully managed. Pricing is per seat, and you get your exact price on a demo. You can try it free for a week, with no commitment.</p>
     </details>
     <details>
       <summary>Do I keep control of my campaigns and lists?</summary>
-      <p>You should. The floor decides which lists to dial, the campaign hours, the scripts and the drop-rate ceiling, and the provider runs the dialer inside those limits. With Hershel, managers see and manage the floor, campaigns and lists in the Hershel Sigma dashboard.</p>
+      <p>You should. The floor decides which lists to dial, the campaign hours, the scripts and the drop-rate ceiling, and the provider runs the dialer inside those limits. With Hershel Sigma, managers see and manage the floor, campaigns and lists in the Hershel Sigma dashboard.</p>
     </details>
     <details>
       <summary>What does the floor still do with a managed dialer?</summary>
@@ -222,7 +223,7 @@
   </div>
 
   <div class="cta-box">
-    <h2>See Hershel run a floor</h2>
+    <h2>See Hershel Sigma run a floor</h2>
     <p>One platform for calls, callbacks and appointments, managed for you 24/7.</p>
     <a href="/#contact" class="btn btn-primary">Book a demo &rarr;</a>
   </div>
@@ -240,7 +241,7 @@
 <footer>
   <div class="wrap foot">
     <div><a href="/">Home</a><a href="/ai-dialer">AI dialer</a><a href="/predictive-dialer">Predictive dialer</a><a href="/managed-dialer">Managed dialer</a><a href="/crm">CRM</a><a href="/power-dialer-vs-predictive-dialer">Power dialer vs predictive dialer</a><a href="/spam-likely">Spam Likely calls</a><a href="/dial-level-calculator">Dial level calculator</a><a href="/about">About</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/security">Security</a><a href="https://status.hershelsigma.ai">Status</a><a href="/support">Support</a></div>
-    <div>&copy; 2026 Hershel Sigma LLC &middot; info@hershelsigma.ai &middot; <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate <a href="https://sigmavoice.ai">Sigma Voice</a> provides Hershel's phone lines.<span class="theme" role="group" aria-label="Color theme"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg>Light</button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Dark</button></span></div>
+    <div>&copy; Hershel Sigma LLC &middot; info@hershelsigma.ai &middot; <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate <a href="https://sigmavoice.ai">Sigma Voice</a> provides Hershel Sigma's phone lines.<span class="theme" role="group" aria-label="Color theme"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg>Light</button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Dark</button></span></div>
   </div>
 </footer>
 <script src="/assets/theme.js" defer></script>

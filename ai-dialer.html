@@ -84,17 +84,17 @@
         {
           "@type": "Question",
           "name": "How does an AI dialer keep numbers from being flagged as spam?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It watches each outbound caller ID for signs of trouble, such as falling answer rates, spam labels and carrier refusals, and takes a number out of rotation before it drags down the whole campaign. A good one replaces the number automatically and tells a manager what happened." }
+          "acceptedAnswer": { "@type": "Answer", "text": "It watches each outbound caller ID for signs of trouble, such as falling answer rates and spam labels, and takes a number out of rotation before it drags down the whole campaign. A good one replaces the number automatically and tells a manager what happened." }
         },
         {
           "@type": "Question",
           "name": "How much does an AI dialer cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Seat-based dialers charge per agent per month. Hershel is fully managed. Pricing is per seat, and you get your exact price on a demo. You can try it free for a week, with no commitment." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Most cloud dialers charge per agent per month and your team runs them. Hershel Sigma is also priced per seat, with the work of running it included. You get your exact price on a demo. You can try it free for a week, with no commitment." }
         },
         {
           "@type": "Question",
           "name": "Does an AI dialer work with my CRM?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Hershel does. Every appointment-set call is transcribed and turned into a closer brief that lands on the contact in your CRM before the appointment. Hershel connects to GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM through a REST API and webhooks. It also has its own CRM." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Hershel Sigma does. Every appointment-set call is transcribed and turned into a closer brief that lands on the contact in your CRM before the appointment. Hershel Sigma connects to GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM through a REST API and webhooks. It also has its own CRM." }
         }
       ]
     }
@@ -131,7 +131,7 @@
   <ol>
     <li><strong>Read the live floor.</strong> It keeps track of who is waiting, who is talking and how calls are landing.</li>
     <li><strong>Set the pace.</strong> It raises or lowers how many lines it dials per agent so the next free agent gets a live person, without pushing the drop rate past the ceiling the floor chose.</li>
-    <li><strong>Guard the numbers.</strong> It tracks how each outbound caller ID is performing and pulls one that is getting flagged or refused before it hurts the campaign.</li>
+    <li><strong>Guard the numbers.</strong> It tracks how each outbound caller ID is performing and pulls one that is getting flagged before it hurts the campaign.</li>
     <li><strong>Write it down.</strong> After a call that matters, such as a booked appointment, it turns the recording into notes and puts them in the CRM.</li>
     <li><strong>Escalate only when a human must act.</strong> A manager hears about it when a carrier is down or a setting needs a decision, not every time a number moves.</li>
   </ol>
@@ -156,7 +156,7 @@
   <h3>1. AI that talks: voice agents</h3>
   <p>A voice agent is a bot that places the call and holds the conversation itself. It fits simple, scripted calls: confirmations, reminders, basic qualification. Many floors still want a human on every conversation that is meant to book or close.</p>
   <h3>2. AI that runs the dialer: AI-managed dialing</h3>
-  <p>Here people still do the talking. The AI runs everything around them: pacing, caller IDs, carrier health and call notes. This is the kind of AI dialer <a href="/">Hershel</a> is. It targets the hours a floor loses to idle agents, dropped calls and burned numbers, rather than trying to replace the setter.</p>
+  <p>Here people still do the talking. The AI runs everything around them: pacing, caller IDs, carrier health and call notes. This is the kind of AI dialer <a href="/">Hershel Sigma</a> is. It targets the hours a floor loses to idle agents, dropped calls and burned numbers, rather than trying to replace the setter.</p>
 
   <h2>What an AI dialer should manage</h2>
   <h3>Dial pace</h3>
@@ -166,7 +166,7 @@
   <h3>Caller ID health</h3>
   <p>People do not pick up numbers they do not trust. Hiya's 2026 State of the Call report found that <a href="https://www.hiya.com/state-of-the-call" rel="noopener">86% of calls from unknown numbers go unanswered</a>. A caller ID that picks up a spam label does even worse, and it drags the whole campaign's contact rate down with it. An AI dialer should spot a failing number early, rotate it out and replace it.</p>
   <h3>Carrier health</h3>
-  <p>Carriers can refuse calls at their own limits, for example on channel or calls-per-second caps, and those refusals often look like ordinary failed calls in the dialer's reports. An AI dialer that reads the carrier's responses catches a trunk throwing calls away before a whole morning is lost.</p>
+  <p>An AI dialer should read the phone carrier's response to every call, along with its own reports, so a manager knows the lines are working.</p>
   <h3>Call notes and the CRM</h3>
   <p>Every booked appointment should reach the closer with context. An AI dialer can transcribe the call, summarize what the prospect said and post it to the CRM, so setters keep dialing instead of typing.</p>
 
@@ -180,8 +180,8 @@
   </ul>
 
   <div class="callout">
-    <h3>How Hershel does it</h3>
-    <p>Hershel is an AI contact center and outbound sales platform. Hershel Sigma builds the rep console, the manager dashboard, the pacing AI and the Shield in-house, and each client runs on its own dedicated cloud server.</p>
+    <h3>How Hershel Sigma does it</h3>
+    <p>Hershel Sigma is an AI contact center and outbound sales platform. The rep console, the manager dashboard, the pacing AI and the Shield are built in-house, and each client runs on its own dedicated cloud server.</p>
     <ul>
       <li><strong>AI Manager</strong> reads the live floor and adjusts the dial level against drop rate and agent wait time.</li>
       <li><strong>The Shield</strong> balances calls across caller IDs, matches area codes, and monitors SIP responses and answer rates to flag numbers and automatically swap them out for new ones.</li>
@@ -216,21 +216,21 @@
     </details>
     <details>
       <summary>How does an AI dialer keep numbers from being flagged as spam?</summary>
-      <p>It watches each outbound caller ID for signs of trouble, such as falling answer rates, spam labels and carrier refusals, and takes a number out of rotation before it drags down the whole campaign. A good one replaces the number automatically and tells a manager what happened.</p>
+      <p>It watches each outbound caller ID for signs of trouble, such as falling answer rates and spam labels, and takes a number out of rotation before it drags down the whole campaign. A good one replaces the number automatically and tells a manager what happened.</p>
     </details>
     <details>
       <summary>How much does an AI dialer cost?</summary>
-      <p>Seat-based dialers charge per agent per month. Hershel is fully managed. Pricing is per seat, and you get your exact price on a demo. You can try it free for a week, with no commitment.</p>
+      <p>Most cloud dialers charge per agent per month and your team runs them. Hershel Sigma is also priced per seat, with the work of running it included. You get your exact price on a demo. You can try it free for a week, with no commitment.</p>
     </details>
     <details>
       <summary>Does an AI dialer work with my CRM?</summary>
-      <p>Hershel does. Every appointment-set call is transcribed and turned into a closer brief that lands on the contact in your CRM before the appointment. Hershel connects to GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM through a REST API and webhooks. It also has its own CRM.</p>
+      <p>Hershel Sigma does. Every appointment-set call is transcribed and turned into a closer brief that lands on the contact in your CRM before the appointment. Hershel Sigma connects to GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM through a REST API and webhooks. It also has its own CRM.</p>
     </details>
   </div>
 
   <div class="cta-box">
-    <h2>See Hershel run a floor</h2>
-    <p>A managed AI dialer: pace, numbers and notes handled 24/7.</p>
+    <h2>See Hershel Sigma run a floor</h2>
+    <p>A managed AI dialer: pace, numbers and notes handled for you, all day.</p>
     <a href="/#contact" class="btn btn-primary">Book a demo &rarr;</a>
   </div>
 
@@ -252,7 +252,7 @@
 <footer>
   <div class="wrap foot">
     <div><a href="/">Home</a><a href="/ai-dialer">AI dialer</a><a href="/predictive-dialer">Predictive dialer</a><a href="/managed-dialer">Managed dialer</a><a href="/crm">CRM</a><a href="/power-dialer-vs-predictive-dialer">Power dialer vs predictive dialer</a><a href="/spam-likely">Spam Likely calls</a><a href="/dial-level-calculator">Dial level calculator</a><a href="/about">About</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/security">Security</a><a href="https://status.hershelsigma.ai">Status</a><a href="/support">Support</a></div>
-    <div>&copy; 2026 Hershel Sigma LLC &middot; info@hershelsigma.ai &middot; <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate <a href="https://sigmavoice.ai">Sigma Voice</a> provides Hershel's phone lines.<span class="theme" role="group" aria-label="Color theme"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg>Light</button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Dark</button></span></div>
+    <div>&copy; Hershel Sigma LLC &middot; info@hershelsigma.ai &middot; <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate <a href="https://sigmavoice.ai">Sigma Voice</a> provides Hershel Sigma's phone lines.<span class="theme" role="group" aria-label="Color theme"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg>Light</button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Dark</button></span></div>
   </div>
 </footer>
 <script src="/assets/theme.js" defer></script>

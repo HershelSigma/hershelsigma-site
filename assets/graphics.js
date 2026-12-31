@@ -621,7 +621,7 @@ function ringTip(W        , H        , sets        , goal        )              
     const DAY = [[540, 2], [575, 2.2], [612, 2.4], [648, 2.6], [690, 2.4], [735, 2.1], [780, 2.3], [822, 2.6], [868, 2.4], [905, 2.7], [950, 2.9]];
     const levels = []; for (let t = 540; t <= 980; t += 10) levels.push({ at: t * 60000, v: DAY.reduce((v, [a, l]) => (t >= a ? l : v), 2) });
     const reps = ['call', 'wait', 'call', 'call', 'pause', 'call', 'wait', 'call'].map((st) => ({ st, flash: 0 }));
-    const sc = { mode: 'running', levels, marks: [{ at: 690 * 60000, kind: 'dial' }, { at: 780 * 60000, kind: 'reset' }, { at: 950 * 60000, kind: 'dial' }], reps, sets: 17, goal: 24, fill: 17 / 24, burst: 0, rings: [], sparks: [], pulse: null, reveal: 1, startLabel: '9:00 AM', lineNote: null, font: getComputedStyle(m).fontFamily };
+    const sc = { mode: 'running', levels, marks: [{ at: 690 * 60000, kind: 'dial' }, { at: 780 * 60000, kind: 'reset' }, { at: 950 * 60000, kind: 'dial' }], reps, sets: 11, goal: 24, fill: 11 / 24, burst: 0, rings: [], sparks: [], pulse: null, reveal: 1, startLabel: '9:00 AM', lineNote: null, font: getComputedStyle(m).fontFamily };
     const count = m.querySelector('[data-count]'); let n = 0;
     play(m, sc, manager.draw, { every: 3.2, start() { sc.reveal = 0; sc.fill = 0; }, run(canvas) {
       n++; const r = reps[(n * 3) % reps.length]; r.st = r.st === 'call' ? 'wait' : 'call';

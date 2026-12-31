@@ -1,6 +1,6 @@
 # Hershel Sigma AI
 
-> Hershel is a managed AI predictive dialer, contact center and outbound sales platform for small to mid-sized sales teams in home services, roofing, insurance and B2B or financial sales. One place to call new leads, work a list, take callbacks and set appointments, with AI running the dial pace and the phone numbers. Made by Hershel Sigma LLC.
+> Hershel Sigma is a managed AI predictive dialer, contact center and outbound sales platform for small to mid-sized sales teams in home services, roofing, insurance and B2B or financial sales. One place to call new leads, work a list, take callbacks and set appointments, with AI running the dial pace and the phone numbers. Made by Hershel Sigma LLC.
 
 Hershel Sigma builds the rep console, the manager dashboard, the pacing AI and the Shield in-house. Each client runs on its own dedicated cloud server, and Hershel Sigma manages it 24/7.
 
@@ -14,10 +14,11 @@ Hershel Sigma builds the rep console, the manager dashboard, the pacing AI and t
 - **Callbacks and new leads:** a lead who calls back rings the team with their record on screen, and new web leads go straight into the calling list.
 - **Closable (AI closer briefs):** transcribes each appointment call, writes a brief for the closer and posts it to the contact in the CRM before the appointment.
 - **CRM:** contacts with call history and recordings, deals in stages the team names itself, and one calendar for bookings and callbacks.
+- **Asterisk 22:** the phone engine on every client's server, with security fixes until October 2029. Many dialers still run Asterisk 18, which stopped getting them in October 2025.
 
 ## CRM connections
 
-Hershel connects to GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM through a REST API and webhooks. It also has its own CRM.
+Hershel Sigma connects to GoHighLevel, HubSpot, Salesforce, Pipedrive or any other CRM through a REST API and webhooks. It also has its own CRM.
 
 ## Who it is for
 
@@ -44,9 +45,10 @@ Fully managed and priced per seat. The exact price is given on a demo at https:/
 ## Pages
 
 - [Home](https://hershelsigma.ai/): what Hershel Sigma AI does and how it works
-- [About](https://hershelsigma.ai/about): the company behind Hershel (Hershel Sigma LLC, founder Nathan Yonash), and how the name is spelled: Hershel, with no c (often mistyped as Herschel Sigma)
-- [Sigma Voice](https://hershelsigma.ai/sigma-voice): the affiliated voice service provider behind Hershel phone lines, with its customer verification and compliance contact
-- [Terms and Conditions](https://hershelsigma.ai/terms-and-conditions)
+- [About](https://hershelsigma.ai/about): the company behind Hershel Sigma (Hershel Sigma LLC, founder Nathan Yonash), and how the name is spelled: Hershel, with no c (often mistyped as Herschel Sigma)
+- [Sigma Voice](https://hershelsigma.ai/sigma-voice): the affiliated voice service provider behind Hershel Sigma phone lines, with its customer verification and compliance contact
+- [Terms of Service](https://hershelsigma.ai/terms)
+- [Online Terms and Acceptable Use](https://hershelsigma.ai/acceptable-use)
 - [Privacy Policy](https://hershelsigma.ai/privacy)
-- [Security](https://hershelsigma.ai/security): how client data is protected in Hershel: a dedicated dialer server per client, encrypted keys and backups, the audit log, two-step login for admin accounts, and the providers that run it
+- [Security](https://hershelsigma.ai/security): how client data is protected in Hershel Sigma: a dedicated dialer server per client, encrypted keys and backups, the audit log, two-step login for admin accounts, and the providers that run it
 - [Support](https://hershelsigma.ai/support): how to reach Hershel Sigma for help (email info@hershelsigma.ai), what counts as urgent (calls stopped, nothing connecting) and what happens after you write

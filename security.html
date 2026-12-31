@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://hershelsigma.ai/security" />
 <meta property="og:site_name" content="Hershel Sigma AI" />
 <meta property="og:title" content="Security at Hershel Sigma AI" />
-<meta property="og:description" content="How we protect the leads, call records and logins you put into Hershel." />
+<meta property="og:description" content="How we protect the leads, call records and logins you put into Hershel Sigma." />
 <meta property="og:image" content="https://hershelsigma.ai/assets/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -33,7 +33,7 @@
       "@id": "https://hershelsigma.ai/security#page",
       "url": "https://hershelsigma.ai/security",
       "name": "Security at Hershel Sigma AI",
-      "dateModified": "2026-12-04",
+      "dateModified": "2026-12-31",
       "about": { "@id": "https://hershelsigma.ai/#org" },
       "isPartOf": { "@id": "https://hershelsigma.ai/#website" }
     },
@@ -66,12 +66,15 @@
   <div class="crumbs"><a href="/">Hershel Sigma AI</a> / Security</div>
   <div class="eyebrow">Trust</div>
   <h1>Security</h1>
-  <p class="byline">Hershel Sigma LLC &middot; Updated <time datetime="2026-12-04">December 4, 2026</time></p>
+  <p class="byline">Hershel Sigma LLC &middot; Updated <time datetime="2026-12-31">December 31, 2026</time></p>
 
-  <p class="answer">This is how we protect what you put into Hershel: your leads, your call records and the accounts you connect to it. We only list what is in place today. If you don't see something here, don't assume we do it.</p>
+  <p class="answer">This is how we protect what you put into Hershel Sigma: your leads, your call records and the accounts you connect to it. We only list what is in place today. If you don't see something here, don't assume we do it.</p>
 
   <h2>Your own dialer server</h2>
   <p>Every client dials from its own dedicated dialer server. Your leads, call records and recordings are kept on that server, with an encrypted backup copy stored at Cloudflare. No other client dials from it.</p>
+
+  <h2>A supported phone engine</h2>
+  <p>Every client's server runs Asterisk 22, the software that places the calls. It gets security fixes until October 2029. Many dialers still run Asterisk 18, which <a href="https://docs.asterisk.org/About-the-Project/Asterisk-Versions/" rel="noopener">stopped getting them in October 2025</a>.</p>
 
   <h2>Your data stays with your company</h2>
   <p>Each client's campaigns, reps, leads and reports are kept apart from every other client's. Your team sees your company only, and nobody at another company can open anything of yours.</p>
@@ -96,13 +99,13 @@
   <p>Your dialer server is backed up every night too, including your leads, call records and recordings. Each backup is encrypted on your server before it goes to Cloudflare.</p>
 
   <h2>Who on our side can see your data</h2>
-  <p>We run Hershel for you as a managed service, so our own team can see your account. We use that access to set up, run, fix and support your dialer. Everyone on our side who has it signs in with an admin account, and admin accounts require two-step login.</p>
+  <p>We run Hershel Sigma for you as a managed service, so our own team can see your account. We use that access to set up, run, fix and support your dialer. Everyone on our side who has it signs in with an admin account, and admin accounts require two-step login.</p>
 
   <h2>Watching for problems</h2>
   <p>Errors in the platform are reported automatically to Sentry, our error tracker, and we work through them. Each service in your account reports in to the platform while it runs. If one stops reporting, the platform marks it as down.</p>
 
   <h2>Where it runs</h2>
-  <p>We use these providers to run Hershel:</p>
+  <p>We use these providers to run Hershel Sigma:</p>
   <ul>
     <li>Vercel hosts the dashboard.</li>
     <li>Cloudflare runs our API and stores the encrypted backups.</li>
@@ -135,7 +138,7 @@
 <footer>
   <div class="wrap foot">
     <div><a href="/">Home</a><a href="/ai-dialer">AI dialer</a><a href="/predictive-dialer">Predictive dialer</a><a href="/managed-dialer">Managed dialer</a><a href="/crm">CRM</a><a href="/power-dialer-vs-predictive-dialer">Power dialer vs predictive dialer</a><a href="/spam-likely">Spam Likely calls</a><a href="/dial-level-calculator">Dial level calculator</a><a href="/about">About</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/security">Security</a></div>
-    <div>&copy; 2026 Hershel Sigma LLC &middot; info@hershelsigma.ai &middot; <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate <a href="https://sigmavoice.ai">Sigma Voice</a> provides Hershel's phone lines.<span class="theme" role="group" aria-label="Color theme"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg>Light</button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Dark</button></span></div>
+    <div>&copy; Hershel Sigma LLC &middot; info@hershelsigma.ai &middot; <a href="tel:+17869634340" style="white-space:nowrap">(786) 963-4340</a><br />Our affiliate <a href="https://sigmavoice.ai">Sigma Voice</a> provides Hershel Sigma's phone lines.<span class="theme" role="group" aria-label="Color theme"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg>Light</button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Dark</button></span></div>
   </div>
 </footer>
 <script src="/assets/theme.js" defer></script>
